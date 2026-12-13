@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en">
-<head>
+<head><script>if(self!==top)document.documentElement.classList.add("framed")</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#020203">
@@ -276,6 +276,13 @@ input[type=range]:is(:hover,:focus-visible,:active)::-webkit-slider-thumb{transf
  #below{display:block;width:100%;height:320px}
  #above{display:block;position:fixed;left:0;top:-240px;width:100%;height:244px;z-index:5;background:#020203;-webkit-mask-image:linear-gradient(#000 240px,#0000);mask-image:linear-gradient(#000 240px,#0000)}
 }
+
+/* Embedded in another page (the drawer on alexmichael.net): stay a fixed box and let
+   swipes scroll the page around it. */
+html.framed,html.framed body{overscroll-behavior:auto;position:fixed;inset:0;height:100%;overflow:hidden;touch-action:manipulation}
+html.framed #above,html.framed #below{display:none}
+html.framed #screen{position:absolute;inset:0;height:100%;overflow:hidden;clip-path:none}
+html.framed #surface{touch-action:pan-y}
 </style>
 </head>
 <body>
@@ -1069,7 +1076,7 @@ const safeMatch=()=>{try{matchEdges()}catch{}}
 setInterval(safeMatch,200)
 movie.addEventListener('seeked',safeMatch)
 // The page may extend past the screen for the strip above; keep it from scrolling.
-const keepStill=()=>!(window.visualViewport?.scale>1.01)
+const keepStill=()=>self===top&&!(window.visualViewport?.scale>1.01)
 addEventListener('scroll',()=>{if(keepStill()&&(scrollX||scrollY))scrollTo(0,0)},{passive:true})
 // Fill mode lets the picture overflow the screen box; never let that box scroll.
 roomEl.addEventListener('scroll',()=>{if(roomEl.scrollTop||roomEl.scrollLeft)roomEl.scrollTop=roomEl.scrollLeft=0},{passive:true})
