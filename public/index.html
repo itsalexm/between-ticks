@@ -549,12 +549,19 @@ const leanNetwork=!!connectionHint&&(connectionHint.saveData||['slow-2g','2g','3
 let lightPrint=webCopy&&(qualityHint==='lite'||qualityHint!=='full'&&leanNetwork)
 let triedBackup=false,networkWatch=0
 function tryBackup(allowFull=false){
- if(mediaBase&&fault.hidden){const at=playhead();mediaBase='';source(view.aperture,at);return true}
- if(!webCopy||triedBackup||lightPrint&&!allowFull||!allowFull&&qualityHint==='full'||!fault.hidden)return false
+ if(!fault.hidden)return false
  const at=playhead()
- triedBackup=true;lightPrint=!lightPrint
- source(view.aperture,at)
- return true
+ // A load error means the cached copy failed: use the same-origin one.
+ if(allowFull&&mediaBase){mediaBase='';source(view.aperture,at);return true}
+ // A stall means a slow connection: try the lighter print, still from the cache.
+ if(webCopy&&!triedBackup&&!(lightPrint&&!allowFull)&&!(!allowFull&&qualityHint==='full')){
+  triedBackup=true;lightPrint=!lightPrint
+  source(view.aperture,at)
+  return true
+ }
+ // Still stuck with nothing lighter to try: the cache may be unreachable.
+ if(mediaBase){mediaBase='';source(view.aperture,at);return true}
+ return false
 }
 function bufferedLater(){
  clearTimeout(networkWatch)
@@ -644,8 +651,10 @@ movie.addEventListener('error',()=>{
  if(movie.error?.code===1||tryBackup(true))return
  fail(movie.error?.code===2?'The connection was interrupted. Try resuming the film.':'The film could not load. Try a browser that supports MP4 video.')
 })
+let retries=0
 get('retry').onclick=()=>{
- mediaBase=''
+ // Try the cache first, then alternate with the same-origin copy.
+ mediaBase=webCopy&&retries++%2===0?'https://ticks-media.alexmichael.net/':''
  fault.hidden=true;bar.removeAttribute('inert')
  wanted=true
  source(view.aperture,recovery)
