@@ -8,5 +8,6 @@
     "run_worker_first": ["/*.mp4"]
   },
   "r2_buckets": [{ "binding": "MEDIA", "bucket_name": "ticks-media" }],
-  "routes": [{ "pattern": "ticks.alexmichael.net", "custom_domain": true }]
+  "routes": [{ "pattern": "ticks.alexmichael.net", "custom_domain": true }],
+  "observability": { "logs": { "enabled": true, "invocation_logs": true } }
 }
