@@ -414,7 +414,7 @@ function viewport(){
  const w=Math.floor(Math.min(innerWidth,vv?.scale===1?vv.width:innerWidth))
  const h=Math.floor(Math.min(innerHeight,document.documentElement.clientHeight||innerHeight,vv?.scale===1?vv.height:innerHeight))
  if(w<3||h<3)return
- const guard=embedded&&h>w&&(!full()||fallbackFull)?Math.max(10,limit(Math.round((h-1.68*w)*.50),82)):0
+ const guard=embedded&&h>w&&(!full()||fallbackFull)?Math.max(24,limit(Math.round((h-1.68*w)*.50),82)):0
  roomEl.style.height=h+'px'
  roomEl.style.width=w+'px'
  roomEl.style.setProperty('--guard',guard+'px')
@@ -860,6 +860,9 @@ async function fullScreen(){
  }catch{fallbackFull=!full()}
  sizeIcon();reveal(1550)
 }
+// In-app browsers (X, Instagram) give the page a short box with app chrome over it.
+// Start them in Fill mode so the picture covers the screen; the button switches back to Fit.
+if(embedded){fallbackFull=true;sizeIcon()}
 document.addEventListener('fullscreenchange',sizeIcon)
 document.addEventListener('webkitfullscreenchange',sizeIcon)
 function captions(){
