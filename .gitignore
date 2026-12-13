@@ -1,0 +1,6 @@
+.wrangler/
+node_modules/
+media/
+editions/
+*.local.md
+.DS_Store
