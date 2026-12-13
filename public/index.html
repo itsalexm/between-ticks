@@ -374,7 +374,7 @@ function unpack(name){
  return result
 }
 function asset(name){
- if(!inline)return name
+ if(!inline)return mediaBase&&name.endsWith('.mp4')?mediaBase+name:name
  if(!urls.has(name))urls.set(name,URL.createObjectURL(unpack(name)))
  return urls.get(name)
 }
@@ -537,6 +537,9 @@ function menu(open){
 // Pick one matching print. Never inspect the network or switch quality
 // in the portable edition, which already contains both camera angles.
 const webCopy=!inline&&!localFolder
+// The films stream from a cached R2 domain. If it fails or stalls, fall back to
+// the same-origin copies, which the site's Worker still serves.
+var mediaBase=webCopy?'https://ticks-media.alexmichael.net/':''
 // Network estimates include the user's internet connection even when the
 // bytes are on this machine. Honor an explicit Lite selection locally.
 const loopback=['localhost','127.0.0.1','[::1]'].includes(location.hostname)
@@ -546,6 +549,7 @@ const leanNetwork=!!connectionHint&&(connectionHint.saveData||['slow-2g','2g','3
 let lightPrint=webCopy&&(qualityHint==='lite'||qualityHint!=='full'&&leanNetwork)
 let triedBackup=false,networkWatch=0
 function tryBackup(allowFull=false){
+ if(mediaBase&&fault.hidden){const at=playhead();mediaBase='';source(view.aperture,at);return true}
  if(!webCopy||triedBackup||lightPrint&&!allowFull||!allowFull&&qualityHint==='full'||!fault.hidden)return false
  const at=playhead()
  triedBackup=true;lightPrint=!lightPrint
@@ -616,7 +620,8 @@ function source(name,t){
  changing=true
  if(started)spinner.hidden=false
  movie.pause()
- try{movie.src=asset(name+(lightPrint?'-lite':'')+(narrated?'-voice':'')+'.mp4')}catch{return fail('Could not open this copy of the film.')}
+ movie.crossOrigin=mediaBase?'anonymous':null
+  try{movie.src=asset(name+(lightPrint?'-lite':'')+(narrated?'-voice':'')+'.mp4')}catch{return fail('Could not open this copy of the film.')}
  movie.defaultPlaybackRate=rate
  setAudio()
  movie.preload=started?'auto':'metadata'
@@ -640,6 +645,7 @@ movie.addEventListener('error',()=>{
  fail(movie.error?.code===2?'The connection was interrupted. Try resuming the film.':'The film could not load. Try a browser that supports MP4 video.')
 })
 get('retry').onclick=()=>{
+ mediaBase=''
  fault.hidden=true;bar.removeAttribute('inert')
  wanted=true
  source(view.aperture,recovery)
