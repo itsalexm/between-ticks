@@ -269,7 +269,10 @@ input[type=range]:is(:hover,:focus-visible,:active)::-webkit-slider-thumb{transf
 @media(orientation:portrait){
  html,body{position:static;inset:auto;height:auto;overflow:visible;touch-action:pinch-zoom;scrollbar-width:none}
  html::-webkit-scrollbar,body::-webkit-scrollbar{display:none}
- #screen{position:relative;inset:auto;height:100vh;height:100dvh;overflow:clip}
+ /* Let the picture run on under the bottom edge (X's bar) instead of a stretched strip,
+    like Undertow's overscan. Sides and top stay clipped. */
+ #screen{position:relative;inset:auto;height:100vh;height:100dvh;overflow:visible;clip-path:inset(0 0 -400px 0);z-index:1}
+ #transport:before{bottom:-160px}
  #below{display:block;width:100%;height:320px}
  #above{display:block;position:fixed;left:0;top:-240px;width:100%;height:244px;z-index:5;background:#020203;-webkit-mask-image:linear-gradient(#000 240px,#0000);mask-image:linear-gradient(#000 240px,#0000)}
 }
@@ -1054,7 +1057,7 @@ function matchEdges(){
  if(started&&vw&&movie.readyState>=2&&roomEl.dataset.state!=='finished'&&view.h>=H-2){
   const half=Math.min(1,H/view.h)/2,dy=Math.max(2,Math.round(vh*.012))
   edgeCtx.drawImage(movie,0,Math.round((.5-half)*vh),vw,dy,0,0,32,1)
-  edgeCtx.drawImage(movie,0,Math.round((.5+half)*vh)-dy,vw,dy,0,1,32,1)
+  edgeCtx.drawImage(movie,0,vh-dy,vw,dy,0,1,32,1)
   const d=edgeCtx.getImageData(0,0,32,2).data
   top=meanHex(d,0);bottom=meanHex(d,128)
   belowCtx.drawImage(edgeCtx.canvas,0,1,32,1,0,0,32,1)
