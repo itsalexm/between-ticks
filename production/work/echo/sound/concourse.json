@@ -1,0 +1,125 @@
+{
+  "out": "concourse",
+  "takes": [
+    {
+      "id": "concourse0",
+      "voice": "af_sarah",
+      "text": "The service to North Pier is now boarding at the far end of the platform.",
+      "effects": [
+        "raw"
+      ],
+      "speed": 0.96,
+      "lang": "en-us"
+    },
+    {
+      "id": "concourse1",
+      "voice": "am_echo",
+      "text": "No, she took the car this morning. It's on the other side.",
+      "effects": [
+        "raw"
+      ],
+      "speed": 1.083,
+      "lang": "en-us"
+    },
+    {
+      "id": "concourse2",
+      "voice": "am_fenrir",
+      "text": "Hey, how've you been? I was just thinking about you the other day.",
+      "effects": [
+        "raw"
+      ],
+      "speed": 1.1320000000000001,
+      "lang": "en-us"
+    },
+    {
+      "id": "concourse3",
+      "voice": "af_aoede",
+      "text": "It's freezing out here. Do you have your gloves? Here, take mine.",
+      "effects": [
+        "raw"
+      ],
+      "speed": 1.181,
+      "lang": "en-us"
+    },
+    {
+      "id": "concourse4",
+      "voice": "am_liam",
+      "text": "That'd be wonderful. I'll call you when I get there.",
+      "effects": [
+        "raw"
+      ],
+      "speed": 1.034,
+      "lang": "en-us"
+    },
+    {
+      "id": "concourse5",
+      "voice": "af_nova",
+      "text": "Oh, I know. We should go there again. I love it.",
+      "effects": [
+        "raw"
+      ],
+      "speed": 1.083,
+      "lang": "en-us"
+    },
+    {
+      "id": "concourse6",
+      "voice": "am_onyx",
+      "text": "I came down the other way, over the footbridge.",
+      "effects": [
+        "raw"
+      ],
+      "speed": 1.1320000000000001,
+      "lang": "en-us"
+    },
+    {
+      "id": "concourse7",
+      "voice": "bf_lily",
+      "text": "Do you want to grab a coffee while we wait?",
+      "effects": [
+        "raw"
+      ],
+      "speed": 1.181,
+      "lang": "en-gb"
+    },
+    {
+      "id": "concourse8",
+      "voice": "bm_daniel",
+      "text": "Oh, lovely. Have you had a chance to look at it yet?",
+      "effects": [
+        "raw"
+      ],
+      "speed": 1.034,
+      "lang": "en-gb"
+    },
+    {
+      "id": "concourse9",
+      "voice": "af_jessica",
+      "text": "It's your lucky day. I've got an extra one in here somewhere.",
+      "effects": [
+        "raw"
+      ],
+      "speed": 1.083,
+      "lang": "en-us"
+    },
+    {
+      "id": "concourse10",
+      "voice": "am_puck",
+      "text": "I'm on my way. Hang on, it's here.",
+      "effects": [
+        "raw"
+      ],
+      "speed": 1.1320000000000001,
+      "lang": "en-us"
+    },
+    {
+      "id": "concourse11",
+      "voice": "af_sky",
+      "text": "Yes, that's the one. Right down there.",
+      "effects": [
+        "raw"
+      ],
+      "speed": 1.181,
+      "lang": "en-us"
+    }
+  ]
+}

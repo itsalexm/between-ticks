@@ -1,0 +1,511 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Between Ticks · Narration</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--gold:#f4cf96;--dim:#b1b5bf;--line:#30323a;--dark:#101116;--cool:#adcbc4;--mono:ui-monospace,Consolas,monospace}
+body{margin:0;font:14px/1.48 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:#111217;color:#f4f3f0}
+h1,h2,h3,p{margin:0}h1{font:normal 28px/1 Georgia,serif;letter-spacing:-.85px}
+h1 em{font-weight:400}
+header,.row,button{display:flex;align-items:center}
+header{padding:18px 3vw;gap:10px;background:#15161b;border-bottom:1px solid var(--line)}
+header>span{letter-spacing:.13em;text-transform:uppercase;font-size:10px;border-left:1px solid #505159;padding:4px 0 4px 17px;margin-left:7px}
+.grow{flex:1;min-width:0}
+button,label,input,textarea,select{font:inherit;color:inherit}
+button{gap:7px;font-size:13px;min-height:36px;justify-content:center;border:1px solid #41434a;border-radius:7px;background:#24262d;padding:6px 13px;white-space:nowrap;cursor:pointer}
+button:hover{background:#37393f}
+button[aria-pressed=true],button.strong{color:#18130c;background:var(--gold);border-color:var(--gold);font-weight:600}
+button.strong:hover{background:#ffdea9}
+button:disabled{opacity:.46;cursor:default}
+button.quiet{border-color:transparent;background:none;color:var(--dim)}
+button.quiet:hover{color:#fff;background:#24252b}
+button:focus-visible,textarea:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.6}
+main{display:grid;grid-template-columns:minmax(0,1fr) clamp(305px,28vw,400px);gap:2.55vw;max-width:1900px;margin:auto;padding:24px 3vw}
+.stage{display:grid;place-items:center;background:#040405;overflow:hidden;border-radius:9px;position:relative;height:clamp(265px,min(54vh,37vw),830px)}
+video{width:100%;height:100%;object-fit:contain;position:absolute;inset:0}
+#subs{position:absolute;bottom:6%;width:max-content;max-width:85%;white-space:pre-line;color:white;background:#000b;font-size:clamp(16px,1.45vw,26px);text-align:center;border-radius:4px;padding:3px 10px;pointer-events:none}
+#subs:empty{display:none}
+.row{gap:9px;flex-wrap:wrap}
+#toolbar{padding:10px 0;flex-wrap:nowrap;gap:4px}
+#toolbar button{padding:6px 8px}
+#toggle{width:40px;height:40px;background:#efebe2;color:#1d1d21;border:0;border-radius:50%}
+#toggle svg{fill:currentColor;stroke:none}
+#time{font:13px var(--mono);letter-spacing:.015em;color:var(--gold);margin-right:6px}
+#bar{display:flex;gap:2px;border-radius:7px;border:1px solid #353740;padding:2px}
+#bar button{border:none;min-height:29px;border-radius:5px}
+#bar [aria-pressed=false]{background:transparent;color:var(--dim)}
+#bar [aria-pressed=false]:hover{color:white}
+#track{border:1px solid #33343b;background:#191a20;border-radius:8px;overflow:hidden}
+#ruler{height:108px;width:100%;display:block;cursor:crosshair;touch-action:none}
+#ruler:focus-visible{outline:2px solid var(--gold);outline-offset:-3px}
+#legend{padding:9px 12px;border-top:1px solid var(--line);color:var(--dim);font-size:12px}
+#legend .block{width:9px;height:9px;border-radius:2px;background:#93c8be}
+#feedback{padding:12px 0;min-height:50px;font-size:13px;color:var(--dim)}
+#feedback.alert,.warn{color:#ffc2a4}
+aside{background:#191a20;border:1px solid #30323a;border-radius:10px;padding:20px;height:fit-content}
+h2{font-size:17px;font-weight:550;letter-spacing:-.26px}
+h3{font-size:13px;font-weight:540}
+#drop{padding:25px 18px;border:1px dashed #51525b;border-radius:7px;margin-top:18px;color:var(--dim);font-size:14px}
+#drop svg{width:30px;height:30px;display:block;color:var(--gold);margin:0 0 16px}
+#drop strong{display:block;color:#ededec;font-weight:520;margin-bottom:6px}
+aside #takes{max-height:clamp(152px,30vh,380px);overflow-y:auto;overscroll-behavior:contain;margin:12px -6px 0}
+#takes button{width:100%;text-align:left;justify-content:flex-start;padding:8px;border:1px solid transparent;gap:11px;background:none;border-radius:6px}
+#takes button span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}
+#takes time{color:var(--dim);font:12px var(--mono)}
+#takes button.on{background:#353034;color:#ffda9f;border-color:#554b40}
+#takes button.on time{color:#efce95}
+#takes button:hover{background:#333338}
+#inspector{border-top:1px solid var(--line);padding-top:14px;margin-top:12px}
+#inspector .row{gap:5px}
+#inspector button{min-height:32px;padding:4px 9px}
+input:not([type=file]),textarea{background:#101116;border:1px solid #36373d;min-height:36px;border-radius:6px;padding:8px 9px}
+textarea{width:100%;min-height:78px;resize:vertical}
+#inspector label{font-size:12px;color:var(--dim);display:block;margin:14px 0 5px}
+#gain{width:70px;margin-right:4px}
+#at{font:13px var(--mono);width:108px}
+#selected{font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#scope{width:100%;height:35px;display:block;margin-top:9px}
+#issue{font-size:13px;padding-top:7px}
+#instructions{margin-top:16px;font-size:13px;color:var(--dim)}
+#instructions p+p{margin-top:8px}
+main.drag #drop,main.drag aside{border-color:var(--gold);background:#2b2928}
+.help{color:#999eaa;font-size:12px}
+code{font:12px var(--mono);color:#e2ded6}
+[hidden]{display:none!important}
+@media (min-height:900px){main{padding-top:36px}}
+@media(max-width:910px){
+ header{flex-wrap:wrap;padding:16px 4vw}
+ header>span{display:none}
+ main{grid-template-columns:1fr;padding:20px 4vw 36px;gap:10px}
+ .stage{height:clamp(170px,48vw,50vh)}
+ aside{padding:16px}
+ .stage.tall{height:55vh}
+}
+@media(max-width:560px){
+ header{gap:6px}header button{font-size:12px;padding:5px 9px}
+ h1{font-size:22px}#toolbar{flex-wrap:wrap}#time{font-size:12px}
+ #toolbar .grow{display:none}#bar{margin-left:auto}#bar button{font-size:12px}
+ #toolbar .pair{gap:1px}#toolbar .pair button{padding:4px}
+ .help{display:none}
+}
+@media(max-width:390px){header .grow{display:none}h1{width:100%;margin-bottom:6px}#bar button{padding:4px 5px}}
+</style>
+</head>
+<body>
+<header>
+ <h1>Between <em>Ticks</em></h1><span>Narration</span><div class="grow"></div>
+ <button id="open">Open project</button>
+ <button id="save" class="strong" disabled>Save project</button>
+ <input hidden type="file" id="project" accept="application/json,.json">
+</header>
+<main>
+<section aria-label="Picture and timeline">
+ <div class="stage">
+  <video id="video" aria-label="Preview" playsinline preload="metadata" poster="site/opening.jpg" src="site/wide.mp4"></video>
+  <div id="subs"></div>
+ </div>
+ <div id="toolbar" class="row">
+  <output id="time" aria-label="Timecode">00:00:00:00</output>
+  <div class="grow"></div>
+  <div class="row pair">
+   <button id="back" aria-label="Previous frame" title="Previous frame" class="quiet"><svg viewBox="0 0 20 20"><path d="M4 4v12m12-12L7 10l9 6z"/></svg></button>
+   <button id="toggle" aria-label="Play"></button>
+   <button id="next" aria-label="Next frame" title="Next frame" class="quiet"><svg viewBox="0 0 20 20"><path d="M16 4v12M4 4l9 6-9 6z"/></svg></button>
+  </div>
+  <div class="grow"></div>
+  <div class="row" id="bar">
+   <button id="wide" aria-pressed="true">Wide</button>
+   <button id="phone" aria-pressed="false">Portrait</button>
+  </div>
+ </div>
+ <div id="track">
+   <canvas id="ruler" role="slider" aria-label="Edit position" tabindex="0" aria-valuemin="0" aria-valuemax="5183" aria-valuenow="0"></canvas>
+   <div class="row" id="legend"><i class="block"></i>Voice takes <div class="grow"></div><span class="help">Space to play · Arrow keys to step</span></div>
+ </div>
+ <div id="feedback" role="status">Click the timeline or use the arrow keys to place a take anywhere in the film.</div>
+</section>
+<aside>
+ <div class="row"><h2 class="grow">Voice takes</h2><button id="new">＋ Add take</button></div>
+ <input hidden type="file" id="audio" accept=".wav,.mp3,audio/wav,audio/mpeg">
+ <div id="drop">
+  <svg viewBox="0 0 32 32"><path d="M2 15v3m4-8v13m5-18v22m5-15v9m5-18v26m5-20v14m4-9v4"/></svg>
+  <strong>Drop a take at the playhead</strong>
+  Choose a WAV or MP3 from your computer. Add one phrase at a time.
+ </div>
+ <div id="takes"></div>
+ <div id="inspector" hidden>
+  <div class="row">
+   <h3 id="selected" class="grow"></h3>
+   <button id="delete" class="quiet">Remove</button>
+  </div>
+  <canvas id="scope" aria-label="Waveform"></canvas>
+  <label for="at">Start timecode</label>
+  <div class="row"><input type="text" id="at" inputmode="text" maxlength="11" placeholder="00:00:00:00"><button id="here">Set to playhead</button></div>
+  <label for="transcript">Caption</label>
+  <textarea id="transcript" placeholder="Type the words in this take." rows="2" spellcheck="true"></textarea>
+  <div class="row">
+   <label for="gain" style="margin:0">Trim</label><input id="gain" type="number" min="-24" max="12" step="0.5" value="0"><span class="help">dB</span>
+   <div class="grow"></div><button id="audition">Preview take</button>
+  </div>
+  <div id="issue" role="status" class="warn"></div>
+ </div>
+ <div id="instructions">
+  <p>Save <code>takes.json</code> beside this page. It includes your recordings, captions and timing.</p>
+  <p>Everything stays on this computer. Read <code>voice/README.md</code> to add optional narration and captions to a copy of the film.</p>
+ </div>
+</aside>
+</main>
+<script>
+"use strict"
+const $=id=>document.getElementById(id), v=$('video'), r=$('ruler')
+const fps=24,duration=216,total=duration*fps,fmt='between-ticks-takes-v1'
+let items=[],selected=null,ar='wide',serial=0,dirty=false,current=0,move=false,previewUntil=0
+let ctx,voice,token=0,raf=0,lastFrame=-1,loading=false,carry=0
+function wake(){
+ if(!ctx)ctx=new (window.AudioContext||window.webkitAudioContext)()
+ if(ctx.state!=='running')ctx.resume().catch(()=>{})
+}
+function message(text,warning=false){
+ $('feedback').textContent=text
+ $('feedback').classList.toggle('alert',warning)
+}
+const cap=(n,a=0,b=total-1)=>Math.min(b,Math.max(a,n))
+const pad=n=>String(n).padStart(2,'0')
+const timecode=f=>[f/86400|0,(f/1440|0)%60,(f/24|0)%60,f%24].map(pad).join(':')
+function parseTime(value){
+ const t=value.trim()
+ if(/^\d+(?:\.\d+)?$/.test(t))return Math.round(+t*fps)
+ if(!/^\d\d:[0-5]\d:[0-5]\d:[0-2]\d$/.test(t))return -1
+ const [h,m,s,f]=t.split(':').map(Number)
+ return f>=fps?-1:((h*60+m)*60+s)*fps+f
+}
+function problem(k,full=true){
+ if(k.at<0||k.at>=total||k.at/fps+k.sound.duration>duration)return 'This take extends beyond the film.'
+ if(items.some(x=>x!==k&&x.at<k.at+k.sound.duration*fps&&x.at+x.sound.duration*fps>k.at))return 'This take overlaps another recording. Move it or trim the source.'
+ if(full&&!k.text.trim())return 'Add a caption before mixing.'
+ return ''
+}
+function ordered(){return items.slice().sort((a,b)=>a.at-b.at)}
+function fit(el){
+ const w=el.clientWidth,h=el.clientHeight
+ const q=Math.min(2,window.devicePixelRatio||1)
+ if(el.width!==Math.round(w*q)||el.height!==Math.round(h*q)){el.width=Math.round(w*q);el.height=Math.round(h*q)}
+ const g=el.getContext('2d')
+ g.setTransform(q,0,0,q,0,0);g.clearRect(0,0,w,h)
+ return {w,h,g}
+}
+function draw(){
+ const {w,h,g}=fit(r)
+ if(w<2)return
+ g.fillStyle='#1e2026';g.fillRect(0,0,w,28)
+ g.font='11px ui-monospace,Consolas,monospace';g.textBaseline='middle'
+ const spacing=w>820?15:30
+ for(let t=0;t<duration;t+=5){
+   const x=Math.round(w*t/duration)
+   g.fillStyle=t%spacing===0?'#8b8e99':'#525461'
+   if(t%spacing===0&&x<w-40)g.fillText((t/60|0)+':'+pad(t%60),x+6,14)
+   g.fillRect(x,28-(t%spacing===0?11:5),1,t%spacing===0?11:5)
+ }
+ g.fillStyle='#242630';g.fillRect(0,50,w,34)
+ for(let k of items){
+   let x=w*k.at/total,d=Math.max(3,w*k.sound.duration/duration)
+   g.fillStyle=problem(k,false)?'#e67f62':k===selected?'#c7e5df':'#85b3ae'
+   g.fillRect(x,54,d,26)
+   if(k===selected){g.strokeStyle='#ecfdf9';g.strokeRect(x-1.5,52.5,d+3,29)}
+ }
+ const head=cap(w*current/total,1,w-1)
+ g.fillStyle='white';g.fillRect(head-1,0,2,h)
+ g.beginPath();g.moveTo(head-5,1);g.lineTo(head+5,1);g.lineTo(head,9);g.fill()
+ $('time').value=timecode(current)
+ r.setAttribute('aria-valuenow',current)
+ r.setAttribute('aria-valuetext',timecode(current))
+}
+function waveform(){
+ if(!selected)return
+ const {w,h,g}=fit($('scope'))
+ const data=selected.sound.getChannelData(0)
+ const gain=(h-3)*.5/Math.max(.001,selected.peak)
+ g.fillStyle='#97c3bb'
+ const step=Math.max(1,Math.round(data.length/(2e4)))
+ for(let x=0;x<w;x+=2){
+   let hi=.003
+   for(let j=x*data.length/w|0;j<Math.min(data.length,(x+2)*data.length/w);j+=step)hi=Math.max(hi,Math.abs(data[j]))
+   let dy=Math.max(.56,gain*hi)
+   g.fillRect(x,h/2-dy,1.35,2*dy)
+ }
+}
+function display(){
+ const list=$('takes')
+ list.replaceChildren()
+ for(let k of ordered()){
+   const btn=document.createElement('button'),time=document.createElement('time'),name=document.createElement('span')
+   time.textContent=timecode(k.at)
+   name.textContent=k.text.trim()||k.name
+   btn.classList.toggle('on',k===selected)
+   if(problem(k))name.classList.add('warn')
+   btn.append(time,name)
+   btn.onclick=()=>{select(k);seek(k.at)}
+   list.append(btn)
+ }
+ $('issue').textContent=selected?problem(selected):''
+ $('save').disabled=items.length===0
+ draw()
+}
+function select(k){
+ selected=k
+ $('drop').hidden=!!k
+ $('inspector').hidden=!k
+ if(k){
+   $('at').value=timecode(k.at)
+   $('transcript').value=k.text
+   $('gain').value=k.gain
+   $('selected').textContent=k.name
+   waveform()
+ }
+ display()
+}
+function stopVoice(){
+ if(voice){
+   try{voice.node.stop()}catch{}
+   voice.node.disconnect();voice=null
+ }
+}
+function sync(force=false){
+ const t=v.currentTime
+ let k=items.find(m=>m.at/fps<=t&&t<m.at/fps+m.sound.duration)
+ $('subs').textContent=k?.text||''
+ if(!ctx||!k||v.paused||v.seeking||loading){
+   stopVoice()
+   try{v.volume=1}catch{}
+   return
+ }
+ const pos=t-k.at/fps
+ if(force||k!==voice?.k||Math.abs(voice.since+pos-ctx.currentTime)>.11){
+   stopVoice()
+   let node=ctx.createBufferSource(),amp=ctx.createGain()
+   node.buffer=k.sound
+   amp.gain.value=Math.min(Math.pow(10,(k.gain-18)/20)/Math.max(.001,k.rms),.81/Math.max(.001,k.peak))
+   node.connect(amp).connect(ctx.destination)
+   node.start(0,Math.max(0,pos))
+   voice={k,node,since:ctx.currentTime-pos}
+ }
+ try{v.volume=.36}catch{}
+}
+function advance(){
+ raf=0
+ if(loading)return
+ const frame=cap(Math.floor(v.currentTime*fps+.001))
+ if(frame!==lastFrame&&!v.seeking){
+   lastFrame=current=frame
+   draw()
+   sync()
+ }
+ if(previewUntil&&v.currentTime>=previewUntil){previewUntil=0;v.pause()}
+ if(!v.paused)raf=requestAnimationFrame(advance)
+}
+function update(){
+ if(!raf)raf=requestAnimationFrame(advance)
+}
+function seek(f){
+ v.pause();previewUntil=0;stopVoice()
+ f=current=cap(Math.round(f))
+ if(v.readyState>=1&&!loading)v.currentTime=(current+.02)/fps
+ else carry=current
+ lastFrame=-1;draw()
+}
+function play(){
+ wake()
+ if(v.ended||current===total-1)seek(0)
+ v.play().catch(err=>{if(err.name!=='AbortError')message('Playback needs both MP4 files in the site folder.',true)})
+}
+function toggle(){
+ previewUntil=0
+ if(v.paused)play()
+ else v.pause()
+}
+function controls(){
+ const paused=v.paused
+ $('toggle').innerHTML='<svg viewBox="0 0 20 20"><path d="'+(paused?'M5 3l12 7-12 7Z':'M4 3h4v14H4zM12 3h4v14h-4z')+'"/></svg>'
+ $('toggle').setAttribute('aria-label',paused?'Play':'Pause')
+ sync(true);update()
+}
+v.addEventListener('pause',controls)
+v.addEventListener('playing',controls)
+v.addEventListener('seeking',()=>{stopVoice()})
+v.addEventListener('waiting',()=>{stopVoice()})
+v.addEventListener('seeked',()=>{sync(true);update()})
+v.addEventListener('loadedmetadata',()=>{
+ loading=false
+ if(carry){v.currentTime=(carry+.02)/fps;carry=0}
+ update()
+})
+v.addEventListener('error',()=>{loading=false;message('Put this page next to the original site folder, then reopen it.',true)})
+$('toggle').onclick=toggle
+v.onclick=toggle
+$('back').onclick=()=>seek(current-1)
+$('next').onclick=()=>seek(current+1)
+for(let mode of ['wide','phone'])$(mode).onclick=()=>{
+ if(ar===mode)return
+ v.pause();loading=true;carry=current
+ $(ar).setAttribute('aria-pressed','false')
+ ar=mode
+ $(ar).setAttribute('aria-pressed','true')
+ v.parentNode.classList.toggle('tall',ar==='phone')
+ v.poster=ar==='phone'?'site/opening-p.jpg':'site/opening.jpg'
+ v.src='site/'+ar+'.mp4'
+ v.load()
+}
+function place(e){
+ const box=r.getBoundingClientRect()
+ seek((e.clientX-box.left)/box.width*total)
+}
+r.onpointerdown=e=>{
+ if(e.button!==0||!e.isPrimary)return
+ r.setPointerCapture(e.pointerId)
+ move=true;place(e)
+}
+r.onpointermove=e=>{if(move&&e.isPrimary)place(e)}
+r.onpointerup=r.onpointercancel=r.onlostpointercapture=()=>move=false
+window.addEventListener('resize',()=>{draw();waveform()})
+window.addEventListener('keydown',e=>{
+ if(e.metaKey||e.ctrlKey){
+   if(e.key.toLowerCase()==='s'){e.preventDefault();$('save').click()}
+   return
+ }
+ if(e.altKey||['TEXTAREA','INPUT'].includes(e.target.tagName))return
+ if(e.key==='ArrowLeft'||e.key==='ArrowRight'){
+   e.preventDefault();seek(current+(e.key==='ArrowLeft'?-1:1)*(e.shiftKey?24:1))
+ }
+ if(e.code==='Space'&&e.target.tagName!=='BUTTON'){e.preventDefault();if(!e.repeat)toggle()}
+})
+
+function setPosition(f){
+ if(!selected)return
+ if(!Number.isInteger(f)||f<0||f>=total){
+   $('at').value=timecode(selected.at)
+   message('Use a timecode such as 00:00:06:12 or decimal seconds inside the film.',true)
+   return
+ }
+ selected.at=f;dirty=true;seek(f);select(selected)
+ message('Start moved to '+timecode(f)+'.')
+}
+$('at').onchange=()=>setPosition(parseTime($('at').value))
+$('at').onkeydown=e=>{if(e.key==='Enter')e.target.blur()}
+$('here').onclick=()=>setPosition(current)
+$('transcript').oninput=e=>{
+ selected.text=e.target.value
+ display();sync();dirty=true
+}
+$('gain').onchange=e=>{
+ selected.gain=cap(Number(e.target.value),-24,12)
+ e.target.value=selected.gain
+ sync(true);dirty=true
+}
+$('delete').onclick=()=>{
+ v.pause()
+ items=items.filter(k=>k!==selected)
+ select(ordered()[0]||null);sync();dirty=true
+ message('Take removed from the project. The original recording is unchanged.')
+}
+$('audition').onclick=()=>{
+ const start=selected.at
+ seek(start-16)
+ previewUntil=Math.min(duration,start/fps+selected.sound.duration+.65)
+ play()
+}
+function dataOf(bytes){
+ let sections=[]
+ for(let i=0;i<bytes.length;i+=24576)sections.push(btoa(String.fromCharCode(...bytes.subarray(i,i+24576))))
+ return sections.join('')
+}
+async function decode(entry){
+ let {data,at,ext,name,gain,text}=entry
+ if(!['wav','mp3'].includes(ext)||typeof data!=='string'||!Number.isInteger(at)||at<0||at>=total||
+   typeof text!=='string'||typeof name!=='string'||!Number.isFinite(gain))throw Error('Invalid audio entry.')
+ let bytes=Uint8Array.from(atob(data),c=>c.charCodeAt(0))
+ const sound=await ctx.decodeAudioData(bytes.buffer)
+ if(sound.duration>duration)throw Error('This take is longer than the film. Use a shorter excerpt.')
+ const channel=sound.getChannelData(0)
+ let energy=[],peak=0,max=0,block=Math.round(sound.sampleRate*.01)
+ for(let i=0;i<channel.length;i+=block){
+   let s=0
+   for(let j=i;j<i+block&&j<channel.length;j++){
+     let a=channel[j];peak=Math.max(peak,Math.abs(a));s+=a*a
+   }
+   s/=block
+   energy.push(s);max=Math.max(max,s)
+ }
+ if(!(max>1e-9))throw Error('This take appears silent.')
+ let speech=energy.filter(x=>x>max*.002)
+ let rms=Math.sqrt(speech.reduce((a,b)=>a+b,0)/speech.length)
+ return {data,at,ext,name,gain:cap(gain,-24,12),text,sound,peak,rms}
+}
+async function add(file){
+ if(!file)return
+ v.pause()
+ const at=current
+ try{
+   wake()
+   let ext=file.name.split('.').pop().toLowerCase()
+   if(!['wav','mp3'].includes(ext))throw Error('Choose one WAV or MP3 at a time.')
+   const data=dataOf(new Uint8Array(await file.arrayBuffer()))
+   const k=await decode({name:file.name,at,gain:0,text:'',ext,data})
+   items.push(k);select(k);dirty=true
+   $('transcript').focus({preventScroll:true})
+   message('Take placed at '+timecode(at)+'. Preview it with the score, then adjust the start if needed.')
+ }catch(e){message(e.message||'This browser could not decode the recording.',true)}
+}
+$('audio').onchange=e=>add(e.target.files[0])
+$('new').onclick=()=>{v.pause();$('audio').value='';$('audio').click()}
+const main=document.querySelector('main')
+document.addEventListener('dragover',e=>{e.preventDefault();main.classList.add('drag')})
+document.addEventListener('dragleave',e=>{if(!e.relatedTarget)main.classList.remove('drag')})
+document.addEventListener('drop',e=>{
+ e.preventDefault();main.classList.remove('drag')
+ const files=e.dataTransfer.files
+ if(files.length!==1)return message('Drop one recording at a time.',true)
+ if(files[0].name.toLowerCase().endsWith('.json'))loadProject(files[0])
+ else add(files[0])
+})
+$('open').onclick=()=>{v.pause();$('project').value='';$('project').click()}
+$('project').onchange=e=>loadProject(e.target.files[0])
+async function loadProject(file){
+ if(!file)return
+ if(dirty&&!confirm('Replace the unsaved edits in this window?'))return
+ v.pause()
+ try{
+   wake()
+   const spec=JSON.parse(await file.text())
+   if(spec.format!==fmt||!Array.isArray(spec.takes)||!spec.takes.length)throw Error('Choose a saved Between Ticks project.')
+   const fresh=[]
+   for(const k of spec.takes)fresh.push(await decode(k))
+   items=fresh;select(ordered()[0]);seek(selected.at)
+   dirty=false
+   message('Project opened. Check the timing in both formats before making the final mix.')
+ }catch(e){message('Could not open the project. '+e.message,true)}
+}
+$('save').onclick=()=>{
+ if(!items.length)return
+ const takes=ordered().map(({name,ext,at,data,text,gain})=>({name,ext,at,data,text,gain}))
+ const blob=new Blob([JSON.stringify({format:fmt,takes})],{type:'application/json'})
+ const link=document.createElement('a')
+ link.href=URL.createObjectURL(blob);link.download='takes.json'
+ document.body.append(link);link.click();link.remove()
+ setTimeout(()=>URL.revokeObjectURL(link.href),60000)
+ dirty=false
+ const err=ordered().find(k=>problem(k))
+ if(err){
+   select(err)
+   message('Draft saved. Fix the highlighted take before creating the mix.',true)
+ }else message('Save takes.json beside Narration.html, then run the mixing command in voice/README.md.')
+}
+addEventListener('beforeunload',e=>{if(dirty&&items.length){e.preventDefault();e.returnValue=''}})
+controls();select(null)
+
+</script>
+</body>
+</html>

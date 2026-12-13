@@ -1,0 +1,47 @@
+[Script Info]
+Title: Night Line
+ScriptType: v4.00+
+PlayResX: 720
+PlayResY: 1280
+ScaledBorderAndShadow: yes
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Segoe UI Semibold,33,&H00F2F9FF,&H000000FF,&H58060708,&H9806090B,0,0,0,0,100,100,0,0,1,1.7,2.1,2,28,28,249,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:04.91,0:00:08.40,Default,,0,0,0,,{\fad(235,235)\blur0.44}How far can AI get\Nbefore it needs us?
+Dialogue: 0,0:00:08.91,0:00:12.78,Default,,0,0,0,,{\fad(235,235)\blur0.44}Researchers gave AI agents\Nsoftware tasks to finish alone.
+Dialogue: 0,0:00:13.31,0:00:17.92,Default,,0,0,0,,{\fad(235,235)\blur0.44}They measured each task by how long\Nit took a human expert.
+Dialogue: 0,0:00:18.89,0:00:23.29,Default,,0,0,0,,{\fad(235,235)\blur0.44}At even odds of success, an early AI\Ncould handle a few minutes of work.
+Dialogue: 0,0:00:23.85,0:00:26.57,Default,,0,0,0,,{\fad(235,235)\blur0.44}A later model managed an hour.
+Dialogue: 0,0:00:27.22,0:00:30.51,Default,,0,0,0,,{\fad(235,235)\blur0.44}Then most of an afternoon.
+Dialogue: 0,0:00:31.11,0:00:35.61,Default,,0,0,0,,{\fad(235,235)\blur0.44}That measure of AI capability\Ndoubled every few months.
+Dialogue: 0,0:00:37.46,0:00:41.04,Default,,0,0,0,,{\fad(235,235)\blur0.44}But whose clock were we watching?
+Dialogue: 0,0:00:42.70,0:00:46.96,Default,,0,0,0,,{\fad(235,235)\blur0.44}We measured the expert’s time.\NThe machine keeps its own.
+Dialogue: 0,0:00:48.68,0:00:52.74,Default,,0,0,0,,{\fad(235,235)\blur0.44}Imagine it can do a day’s work\Nwhile you ride home.
+Dialogue: 0,0:00:54.01,0:00:58.04,Default,,0,0,0,,{\fad(235,235)\blur0.44}You get off the train.\NYour project is finished.
+Dialogue: 0,0:01:00.21,0:01:04.46,Default,,0,0,0,,{\fad(235,235)\blur0.44}What would you ask it to do tomorrow?
+Dialogue: 0,0:01:06.52,0:01:09.74,Default,,0,0,0,,{\fad(235,235)\blur0.44}What if you asked for a better AI?
+Dialogue: 0,0:01:12.46,0:01:16.73,Default,,0,0,0,,{\fad(235,235)\blur0.44}Somewhere in this room,\Na machine proposes a change.
+Dialogue: 0,0:01:18.12,0:01:22.49,Default,,0,0,0,,{\fad(235,235)\blur0.44}Another runs the test.
+Dialogue: 0,0:01:24.26,0:01:28.71,Default,,0,0,0,,{\fad(235,235)\blur0.44}Most ideas fail.
+Dialogue: 0,0:01:29.54,0:01:33.34,Default,,0,0,0,,{\fad(235,235)\blur0.44}One makes the next test cheaper.
+Dialogue: 0,0:01:34.10,0:01:37.82,Default,,0,0,0,,{\fad(235,235)\blur0.44}So the room tries more ideas.
+Dialogue: 0,0:01:39.19,0:01:43.64,Default,,0,0,0,,{\fad(235,235)\blur0.44}Including ways to improve\Nthe machine that had the idea.
+Dialogue: 0,0:01:47.45,0:01:51.51,Default,,0,0,0,,{\fad(235,235)\blur0.44}There would still be limits.
+Dialogue: 0,0:01:52.45,0:01:56.46,Default,,0,0,0,,{\fad(235,235)\blur0.44}Chips take time to make.
+Dialogue: 0,0:01:58.62,0:02:02.66,Default,,0,0,0,,{\fad(235,235)\blur0.44}Power has to come from somewhere.
+Dialogue: 0,0:02:04.14,0:02:07.75,Default,,0,0,0,,{\fad(235,235)\blur0.44}Even a signal has a speed limit.
+Dialogue: 0,0:02:09.38,0:02:13.76,Default,,0,0,0,,{\fad(235,235)\blur0.44}But think of how much can happen\Nbetween a question…
+Dialogue: 0,0:02:15.62,0:02:18.96,Default,,0,0,0,,{\fad(235,235)\blur0.44}…and the answer.
+Dialogue: 0,0:02:22.16,0:02:26.25,Default,,0,0,0,,{\fad(235,235)\blur0.44}What if the answer is a design?
+Dialogue: 0,0:02:27.03,0:02:31.39,Default,,0,0,0,,{\fad(235,235)\blur0.44}A machine that learns how to learn\Na little faster.
+Dialogue: 0,0:02:33.13,0:02:36.63,Default,,0,0,0,,{\fad(235,235)\blur0.44}Its first task is familiar.
+Dialogue: 0,0:02:37.41,0:02:40.88,Default,,0,0,0,,{\fad(235,235)\blur0.44}Build the next one.
+Dialogue: 0,0:02:42.07,0:02:46.28,Default,,0,0,0,,{\fad(235,235)\blur0.44}How many generations could pass\Nbefore your stop?
+Dialogue: 0,0:02:48.03,0:02:52.24,Default,,0,0,0,,{\fad(235,235)\blur0.44}A future we can no longer predict.\NThe singularity.
+Dialogue: 0,0:02:56.69,0:03:00.52,Default,,0,0,0,,{\fad(235,235)\blur0.44}We picture it somewhere up ahead.
+Dialogue: 0,0:03:02.14,0:03:05.26,Default,,0,0,0,,{\fad(235,235)\blur0.44}What would it look like\Nfrom the other side?

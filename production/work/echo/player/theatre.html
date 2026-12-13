@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#08090b">
+<title>The Rehearsal</title>
+<meta name="description" content="A father, a daughter and a train that learns to run ahead of time. An interactive short film.">
+<meta property="og:title" content="The Rehearsal">
+<meta property="og:description" content="A father, a daughter and a train that learns to run ahead of time.">
+<meta property="og:type" content="video.other">
+<meta name="twitter:card" content="summary_large_image">
+@@SOCIAL@@
+<style>@@STYLE@@</style>
+</head>
+<body>
+<main id="house" aria-label="The Rehearsal" data-view="front">
+  <div id="stage">
+    <canvas id="film" aria-label="The Rehearsal"></canvas>
+    <video id="movie" class="plates" playsinline webkit-playsinline preload="metadata" disablepictureinpicture disableremoteplayback aria-label="The Rehearsal"></video>
+    <div id="glass" aria-hidden="true"></div>
+  </div>
+  <div id="caption" hidden></div>
+  <div id="call" role="status" hidden>
+    <div id="instruction">Knock twice</div>
+    <div id="pips" aria-hidden="true"><i></i><i></i></div>
+  </div>
+  <section id="curtain" aria-labelledby="title">
+    <picture><source media="(orientation:portrait)" srcset="@@VERTICAL@@"><img alt="" fetchpriority="high" id="cover" src="@@COVER@@"></picture>
+    <div class="bill">
+      <h1 id="title"><em>The</em> Rehearsal</h1>
+      <button type="button" id="begin" disabled><svg aria-hidden="true" viewBox="0 0 20 20"><path stroke="none" fill="currentColor" d="M4 2.6Q4 1.2 5.3 2L17 9Q18.5 10 17 11L5.3 18Q4 18.8 4 17.3Z"/></svg><span id="verb">Begin</span></button>
+      <span id="phones"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 14v-2a9 9 0 0118 0v2M7 13H5c-1.5 0-2 1-2 2v3c0 1 .6 2 2 2h2zM17 13h2c1.5 0 2 1 2 2v3c0 1-.6 2-2 2h-2z"/></svg>Best with headphones</span>
+    </div>
+  </section>
+  <div id="busy" role="status" aria-label="Loading" hidden><span></span></div>
+  <section id="notice" hidden role="alert">
+    <p id="reason"></p><button id="retry" type="button">Try again</button><a id="direct" hidden>Open video</a>
+  </section>
+  <div id="dock" role="group" aria-label="Playback controls" hidden>
+    <section id="popup" aria-label="Playback options" hidden>
+      <div id="chapters" role="group" aria-label="Scenes" hidden></div>
+      <div id="speeds" role="group" aria-label="Speed" hidden></div>
+    </section>
+    <div id="scrub">
+      <div class="rail"><div id="loaded"></div><div id="elapsed"></div><div id="marks"></div><i id="thumb"></i></div>
+      <input id="seek" type="range" min="0" max="224" step=".01" value="0" aria-label="Seek through film">
+      <span id="hover" hidden></span>
+    </div>
+    <div id="strip">
+      <button id="play"></button><button id="previous"></button><button id="next"></button>
+      <button id="scenes" aria-expanded="false" aria-controls="chapters"></button>
+      <div class="space"></div>
+      <button id="rate" aria-expanded="false" aria-controls="speeds"></button>
+      <button id="cc" aria-pressed="true"></button><button id="sound"></button><button id="full"></button>
+    </div>
+  </div>
+  <noscript>Enable JavaScript to watch The Rehearsal.</noscript>
+</main>
+@@TAGS@@
+@@REEL@@
+<script>
+;(() => {
+const launch=async () => {
+@@ENGINE@@
+await develop()
+return {render:playFrame,resize:fitFilm}
+}
+const options=@@CONFIG@@;
+@@PLAYER@@
+project(options,launch)
+})()
+</script>
+<!-- @@CREDIT@@ -->
+</body>
+</html>

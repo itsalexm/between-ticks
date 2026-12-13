@@ -1,0 +1,339 @@
+{
+  "sections": [
+    {
+      "head": "The morning forecast",
+      "shot": 11.32,
+      "in": 0,
+      "out": 44,
+      "lines": [
+        [
+          0.88,
+          4.45,
+          null,
+          [],
+          "Soft station noise. A distant radio briefly passes beneath it, too muffled to make out words."
+        ],
+        [
+          5.12,
+          13.25,
+          "On the morning the Earth was copied a million times, the forecast was for snow.",
+          []
+        ],
+        [
+          13.25,
+          17.72,
+          null,
+          [],
+          "The family stays silent. Allow the final wave and the rush into the tunnel to carry the cut."
+        ],
+        [
+          17.8,
+          27.37,
+          "In April nineteen fifty, scientists asked a computer the size of a room to forecast a single day’s weather.",
+          [
+            0
+          ]
+        ],
+        [
+          28.4,
+          32.12,
+          "It took just over a day.",
+          [
+            0
+          ]
+        ],
+        [
+          32.12,
+          44,
+          null,
+          [],
+          "The ticking becomes the sound of wheels. Give the whole transformation to the music."
+        ]
+      ]
+    },
+    {
+      "head": "A different clock",
+      "shot": 51.05,
+      "in": 44,
+      "out": 75.97,
+      "lines": [
+        [
+          44.15,
+          52.9,
+          "A different kind of clock now sets the pace. Inside a modern processor, it can beat several billion times a second.",
+          [
+            1
+          ]
+        ],
+        [
+          55.35,
+          65.65,
+          "Between twenty ten and twenty twenty-four, the amount of computation used to train leading artificial intelligence models roughly quadrupled each year.",
+          [
+            2
+          ]
+        ],
+        [
+          67.1,
+          75.65,
+          "At that rate, it grows a thousandfold between the day a child is born and her fifth birthday.",
+          [
+            2
+          ]
+        ]
+      ]
+    },
+    {
+      "head": "A day to spare",
+      "shot": 81.38,
+      "in": 76,
+      "out": 100,
+      "lines": [
+        [
+          76.65,
+          85.95,
+          "By twenty twenty-six, an AI chip could forecast the path of a hurricane fifteen days ahead, in less than a minute.",
+          [
+            3
+          ]
+        ],
+        [
+          86.33,
+          92.7,
+          "For people on the coast, that could mean an extra day’s warning.",
+          [
+            3
+          ]
+        ],
+        [
+          92.7,
+          100,
+          null,
+          [],
+          "The score carries the train through the snow crystal."
+        ]
+      ]
+    },
+    {
+      "head": "The vortex",
+      "shot": 115.05,
+      "in": 100,
+      "out": 128.75,
+      "lines": [
+        [
+          100.25,
+          107.47,
+          "For over ninety years, a question had puzzled mathematicians studying the motion of fluids.",
+          [
+            4
+          ]
+        ],
+        [
+          107.9,
+          112.45,
+          "Could a whirlpool, on paper, spin infinitely fast?",
+          [
+            4
+          ]
+        ],
+        [
+          112.92,
+          121.98,
+          "In September twenty twenty-six, OpenAI reported that its AI agents had found a proof in about eighty-eight hours.",
+          [
+            4,
+            5
+          ]
+        ],
+        [
+          122.68,
+          127.02,
+          "In mathematics, that instant is called a singularity.",
+          [
+            4
+          ]
+        ],
+        [
+          127.02,
+          128.75,
+          null,
+          [],
+          "Hold the breath as the vortex contracts to a point of light."
+        ]
+      ]
+    },
+    {
+      "head": "Other Earths",
+      "shot": 154.84,
+      "in": 128.75,
+      "out": 168.75,
+      "lines": [
+        [
+          128.95,
+          132.75,
+          "A hurricane has only one past.",
+          [
+            3
+          ]
+        ],
+        [
+          133.35,
+          140.9,
+          "To forecast its future, a machine can simulate a thousand versions of the Earth’s atmosphere.",
+          [
+            3
+          ]
+        ],
+        [
+          141.55,
+          148.85,
+          "In the winter of twenty forty-one, researchers tried the same idea on human civilisation.",
+          []
+        ],
+        [
+          149.35,
+          154.12,
+          "A million Earths took shape inside a computer.",
+          []
+        ],
+        [
+          154.77,
+          157.7,
+          "This time, we were in them.",
+          []
+        ],
+        [
+          158.07,
+          163.92,
+          "On every one of those worlds, a little girl raised her hand.",
+          []
+        ],
+        [
+          163.92,
+          168.75,
+          null,
+          [],
+          "Let the worlds come to rest in a drop of water. Both taps play in the clear."
+        ]
+      ]
+    },
+    {
+      "head": "Half a second",
+      "shot": 187.12,
+      "in": 168.75,
+      "out": 202.1,
+      "lines": [
+        [
+          168.85,
+          173.57,
+          "From that moment, each world went its own way.",
+          []
+        ],
+        [
+          174.07,
+          179.87,
+          "But a discovery made on any one of them belonged to them all.",
+          []
+        ],
+        [
+          180.48,
+          187.9,
+          "When a machine learnt to design its own successor, a million worlds set to work improving it.",
+          []
+        ],
+        [
+          188.5,
+          193.8,
+          "Generations that once took years now passed in fractions of a second.",
+          []
+        ],
+        [
+          194.28,
+          198.52,
+          "The technological singularity had begun.",
+          [
+            6
+          ]
+        ],
+        [
+          198.52,
+          202.1,
+          null,
+          [],
+          "Leave the collapse and the cut to black untouched."
+        ]
+      ]
+    },
+    {
+      "head": "The platform",
+      "shot": 213.98,
+      "in": 202.1,
+      "out": 216,
+      "lines": [
+        [
+          202.21,
+          209.12,
+          "Between the little girl’s first tap and her second, a thousand years of discovery had passed.",
+          []
+        ],
+        [
+          209.8,
+          212.8,
+          "On the platform, it was ten sixteen.",
+          []
+        ],
+        [
+          212.8,
+          216,
+          null,
+          [],
+          "The title is silent. Hold the clock."
+        ]
+      ]
+    }
+  ],
+  "refs": [
+    [
+      "The first electronic forecasts",
+      "NOAA, Mariners Weather Log · 2007",
+      "https://vos.noaa.gov/MWL/dec_07/weatherprediction.shtml",
+      "In April 1950 researchers used the room-sized ENIAC for a one-day weather calculation. The experiment used historical data and took over a day, including interruptions. It was a test, not an operational forecast."
+    ],
+    [
+      "Clock frequency",
+      "Intel, CPU clock speed",
+      "https://www.intel.com/content/www/us/en/gaming/resources/cpu-clock-speed.html",
+      "One gigahertz is a billion cycles per second. Clock cycles and mathematical operations are different quantities."
+    ],
+    [
+      "The pace of training",
+      "Epoch AI, May 2024",
+      "https://epoch.ai/publications/training-compute-of-frontier-ai-models-grows-by-4-5x-per-year",
+      "The historical trend for notable models was about 4.1 times per year from 2010 to May 2024. Compounding the rounded factor of four over five years gives 1,024. This measures the computation used in training. It makes no claim about the rate of growth of intelligence."
+    ],
+    [
+      "A fortnight in under a minute",
+      "Google DeepMind, WeatherNext Cyclones · 6 August 2026",
+      "https://deepmind.google/blog/weathernext-ai-model-achieves-breakthrough-in-forecasting-cyclones/",
+      "The researchers reported one 15-day cyclone forecast in less than a minute on a single TPU. Their tests showed more than a day of additional lead time on average at comparable skill. Their 2026 ensemble included 1,000 possible outcomes. The minute refers to a single forecast."
+    ],
+    [
+      "From ninety years to eighty-eight hours",
+      "OpenAI, On the Navier–Stokes Millennium Prize Problem · 8 September 2026",
+      "https://openai.com/index/navier-stokes-solution/",
+      "The team reports that a system of AI agents arrived at a proposed solution about 88 hours after the first agents launched. Formalisation and verification took a further 17 hours. The vortex is a mathematical construction in an idealised fluid. A real storm cannot reach infinite speeds."
+    ],
+    [
+      "The status of the proof",
+      "Clay Mathematics Institute · 11 September 2026",
+      "https://www.claymath.org/news/navier-stokes-announcement/",
+      "The institute acknowledged the announced solution and distinguished formal verification from wider human understanding and prize evaluation. The script attributes the claim to the research team."
+    ],
+    [
+      "A different meaning of singularity",
+      "Vernor Vinge, The Coming Technological Singularity · 1993",
+      "https://ntrs.nasa.gov/citations/19940022856",
+      "A technological singularity is a speculative idea about accelerating technological change. A mathematical singularity in a model of fluid motion is a separate concept. The cut links them visually. The account of 2041, the simulated Earths and the radio bulletin are fiction."
+    ]
+  ]
+}

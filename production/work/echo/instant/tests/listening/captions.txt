@@ -1,0 +1,73 @@
+0.13 3.18 [Soft piano, footsteps|and a muffled radio]
+3.48 5.23 [A train roars past]
+5.30 8.66 On the morning the Earth|was copied a million times,
+9.35 11.33 the forecast was for snow.
+11.34 12.59 [Two-note chime]
+12.61 14.04 [The doors slide shut]
+14.22 17.56 [Train motors whine higher]
+18.83 20.65 In April 1950,
+20.66 23.30 scientists asked a computer|the size of a room
+23.31 26.10 to forecast a single day’s weather.
+28.33 30.95 [A clock ticks]|It took just over a day.
+33.95 36.62 [Chiming notes quicken]
+40.58 42.36 [Train wheels thunder past]
+44.27 47.00 A different kind of clock|now sets the pace.
+47.19 49.15 Inside a modern processor,
+49.16 51.96 it can beat several billion|times a second.
+53.10 55.06 [Chimes echo over the bass]
+55.28 57.70 Between 2010 and 2024,
+57.71 60.04 the amount of computation|used to train
+60.05 62.38 leading artificial|intelligence models
+62.39 64.97 roughly quadrupled each year.
+65.06 67.06 [Rapid notes climb in pitch]
+67.25 69.46 At that rate,|it grows a thousandfold
+69.47 73.42 between the day a child is born|and her fifth birthday.
+73.60 75.74 [A deep chord swells]
+76.84 78.82 By 2026, an AI chip
+78.83 81.62 could forecast the path|of a hurricane
+81.63 84.96 fifteen days ahead,|in less than a minute.
+86.92 88.48 For people on the coast,
+88.49 90.95 that could mean|an extra day’s warning.
+91.01 93.03 [Glassy chimes]
+93.38 96.46 [Two trains rush past]
+100.40 102.02 For over ninety years,
+102.03 104.22 a question had puzzled|mathematicians
+104.23 106.39 studying the motion of fluids.
+106.42 107.92 [Machinery hums]
+108.01 109.98 Could a whirlpool, on paper,
+109.99 112.04 spin infinitely fast?
+112.05 113.12 [Metallic pings]
+113.13 115.12 In September 2026,
+115.13 117.96 OpenAI reported|that its AI agents
+117.97 121.19 had found a proof|in about eighty-eight hours.
+122.83 126.69 In mathematics, that instant|is called a singularity.
+126.77 129.16 [A single tone lingers]
+129.42 131.92 A hurricane has only one past.
+133.29 135.12 To forecast its future,
+135.13 137.26 a machine can simulate a thousand
+137.27 139.43 versions of the Earth’s atmosphere.
+139.53 141.32 [Distant thunder]
+141.72 143.72 In the winter of 2041,
+143.73 147.62 researchers tried the same idea|on human civilisation.
+149.54 152.96 A million Earths took shape|inside a computer.
+154.63 156.81 This time, we were in them.
+158.86 160.74 On every one of those worlds,
+160.75 163.05 a little girl raised her hand.
+163.55 166.30 [Rain patters over soft piano]
+166.86 168.50 [Two soft taps]
+169.19 172.91 From that moment,|each world went its own way.
+174.10 176.39 But a discovery made|on any one of them
+176.40 178.25 belonged to them all.
+178.33 180.28 [Strings and drums accelerate]
+180.42 183.53 When a machine learnt|to design its own successor,
+183.54 186.75 a million worlds set to work|improving it.
+186.84 188.37 [A chord rings out]
+188.44 190.63 Generations that once took years
+190.64 193.43 now passed in fractions|of a second.
+194.86 197.92 The technological singularity|had begun.
+198.00 200.39 [A low roar builds]
+200.44 202.06 [Sudden silence]
+202.56 205.54 Between the little girl’s|first tap and her second,
+205.55 208.60 a thousand years of discovery|had passed.
+209.18 212.06 On the platform, it was ten sixteen.|[A clock ticks]
+212.14 215.60 [Two piano notes fade away]

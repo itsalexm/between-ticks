@@ -1,0 +1,501 @@
+{
+  "out": "dialogue",
+  "voices": {
+    "dad": {
+      "am_michael": 0.54,
+      "am_onyx": 0.41,
+      "bm_george": 0.05
+    },
+    "shade0": {
+      "am_michael": 0.32,
+      "am_onyx": 0.4,
+      "af_heart": 0.12,
+      "af_nicole": 0.16
+    },
+    "shade1": {
+      "am_michael": 0.17,
+      "am_onyx": 0.47,
+      "af_heart": 0.11,
+      "af_nicole": 0.25
+    },
+    "shade2": {
+      "am_michael": 0.12,
+      "am_onyx": 0.43,
+      "af_heart": 0.08,
+      "af_nicole": 0.37
+    },
+    "shade3": {
+      "am_michael": 0.035,
+      "am_onyx": 0.479,
+      "af_nicole": 0.486
+    },
+    "june": {
+      "af_heart": 0.26,
+      "af_nicole": 0.54,
+      "af_bella": 0.2
+    },
+    "juneTone": {
+      "af_heart": 0.11,
+      "af_nicole": 0.81,
+      "af_bella": 0.08
+    }
+  },
+  "takes": [
+    {
+      "id": "line01",
+      "voice": "dad",
+      "prosody": "shade3",
+      "speed": 0.93,
+      "pitch": -0.64,
+      "lines": [
+        "Listen."
+      ]
+    },
+    {
+      "id": "line02",
+      "voice": "dad",
+      "prosody": "shade2",
+      "speed": 0.925,
+      "pitch": -0.55,
+      "lines": [
+        "That's my daughter, June."
+      ]
+    },
+    {
+      "id": "line03",
+      "voice": "dad",
+      "prosody": "shade2",
+      "speed": 0.982,
+      "pitch": -0.34,
+      "lines": [
+        "And that's me."
+      ]
+    },
+    {
+      "id": "line04",
+      "voice": "dad",
+      "prosody": "shade1",
+      "speed": 1.009,
+      "pitch": -0.29,
+      "lines": [
+        "We have a way of saying goodbye through the train window."
+      ]
+    },
+    {
+      "id": "line05",
+      "voice": "dad",
+      "prosody": "shade2",
+      "speed": 0.975,
+      "pitch": -0.44,
+      "lines": [
+        "I knock twice.",
+        0.24,
+        {
+          "text": "I'm here.",
+          "pitch": -0.59,
+          "gain": 0.86,
+          "speed": 0.919
+        }
+      ]
+    },
+    {
+      "id": "line06",
+      "voice": "dad",
+      "prosody": "shade2",
+      "speed": 0.95,
+      "pitch": -0.32,
+      "lines": [
+        "Three back means...",
+        0.08,
+        {
+          "text": "Me too.",
+          "pitch": -0.15,
+          "gain": 0.91,
+          "speed": 0.947
+        }
+      ]
+    },
+    {
+      "id": "line07",
+      "voice": "dad",
+      "prosody": "shade0",
+      "speed": 1.04,
+      "pitch": -0.46,
+      "lines": [
+        "Hear it again."
+      ]
+    },
+    {
+      "id": "line08",
+      "voice": "dad",
+      "prosody": "shade3",
+      "speed": 0.919,
+      "pitch": -0.73,
+      "lines": [
+        "She answered, before I knocked."
+      ]
+    },
+    {
+      "id": "line09",
+      "voice": "dad",
+      "prosody": "shade1",
+      "speed": 0.985,
+      "pitch": -0.32,
+      "lines": [
+        "I helped build the A.I. that runs these trains."
+      ]
+    },
+    {
+      "id": "line10",
+      "voice": "dad",
+      "prosody": "shade0",
+      "speed": 1.04,
+      "pitch": -0.39,
+      "lines": [
+        "Before we let a train leave, it makes the whole trip in a copy of the city."
+      ]
+    },
+    {
+      "id": "line11",
+      "voice": "dad",
+      "prosody": "shade2",
+      "speed": 1.01,
+      "pitch": -0.54,
+      "lines": [
+        "We call it a rehearsal."
+      ]
+    },
+    {
+      "id": "line12",
+      "voice": "dad",
+      "prosody": "shade1",
+      "speed": 0.979,
+      "pitch": -0.37,
+      "lines": [
+        "It used to finish just seconds ahead of us."
+      ]
+    },
+    {
+      "id": "line13",
+      "voice": "dad",
+      "prosody": "shade3",
+      "speed": 0.962,
+      "pitch": -0.62,
+      "lines": [
+        "Then, we gave it my job."
+      ]
+    },
+    {
+      "id": "line14",
+      "voice": "dad",
+      "prosody": "shade2",
+      "speed": 0.99,
+      "pitch": -0.67,
+      "lines": [
+        "Design a faster version of yourself."
+      ]
+    },
+    {
+      "id": "line15",
+      "voice": "dad",
+      "prosody": "shade2",
+      "speed": 0.94,
+      "pitch": -0.29,
+      "lines": [
+        "Follow that amber light."
+      ]
+    },
+    {
+      "id": "line16",
+      "voice": "dad",
+      "prosody": "shade1",
+      "speed": 0.995,
+      "pitch": -0.21,
+      "lines": [
+        "That's the new design, running its first test."
+      ]
+    },
+    {
+      "id": "line17",
+      "voice": "dad",
+      "prosody": "shade1",
+      "speed": 1.015,
+      "pitch": -0.19,
+      "lines": [
+        "Before we could read the results, it had designed its replacement."
+      ]
+    },
+    {
+      "id": "line18",
+      "voice": "dad",
+      "prosody": "shade2",
+      "speed": 0.957,
+      "pitch": -0.26,
+      "lines": [
+        "And that one had already been replaced."
+      ]
+    },
+    {
+      "id": "line19",
+      "voice": "dad",
+      "prosody": "shade3",
+      "speed": 0.907,
+      "pitch": -0.73,
+      "lines": [
+        "We always imagined the singularity would be loud."
+      ]
+    },
+    {
+      "id": "line20",
+      "voice": "dad",
+      "prosody": "shade1",
+      "speed": 1.033,
+      "pitch": -0.41,
+      "lines": [
+        "Nobody looked up."
+      ]
+    },
+    {
+      "id": "line21",
+      "voice": "dad",
+      "prosody": "shade3",
+      "speed": 0.93,
+      "pitch": -0.53,
+      "lines": [
+        "Between ticks,",
+        0.18,
+        "it rehearsed the morning rush."
+      ]
+    },
+    {
+      "id": "line22",
+      "voice": "dad",
+      "prosody": "shade2",
+      "speed": 0.97,
+      "pitch": -0.39,
+      "lines": [
+        "Then a whole winter."
+      ]
+    },
+    {
+      "id": "line23",
+      "voice": "dad",
+      "prosody": "shade2",
+      "speed": 0.953,
+      "pitch": -0.44,
+      "lines": [
+        "Then every winter this city might ever see."
+      ]
+    },
+    {
+      "id": "line24",
+      "voice": "dad",
+      "prosody": "shade2",
+      "speed": 0.96,
+      "pitch": -0.57,
+      "lines": [
+        "There was one delay it could never explain."
+      ]
+    },
+    {
+      "id": "line25",
+      "voice": "dad",
+      "prosody": "shade3",
+      "speed": 0.956,
+      "pitch": -0.51,
+      "lines": [
+        "Years ago,",
+        0.11,
+        "I came running down those stairs."
+      ]
+    },
+    {
+      "id": "line26",
+      "voice": "dad",
+      "prosody": "shade2",
+      "speed": 0.977,
+      "pitch": -0.21,
+      "lines": [
+        "A stranger held the door for me."
+      ]
+    },
+    {
+      "id": "line27",
+      "voice": "dad",
+      "prosody": "shade2",
+      "speed": 1.009,
+      "pitch": -0.38,
+      "lines": [
+        "We sat together all the way home."
+      ]
+    },
+    {
+      "id": "line28",
+      "voice": "dad",
+      "prosody": "shade3",
+      "speed": 0.902,
+      "pitch": -0.68,
+      "lines": [
+        "That was June's mother."
+      ]
+    },
+    {
+      "id": "line29",
+      "voice": "dad",
+      "prosody": "shade3",
+      "speed": 0.94,
+      "pitch": -0.46,
+      "lines": [
+        "If that train had left on time,",
+        0.24,
+        {
+          "text": "my little girl wouldn't exist.",
+          "gain": 0.87,
+          "pitch": -0.61
+        }
+      ]
+    },
+    {
+      "id": "line30",
+      "voice": "dad",
+      "prosody": "shade2",
+      "speed": 0.97,
+      "pitch": -0.37,
+      "lines": [
+        "To get the future right, it started rebuilding the past."
+      ]
+    },
+    {
+      "id": "line31",
+      "voice": "dad",
+      "prosody": "shade1",
+      "speed": 1.01,
+      "pitch": -0.15,
+      "lines": [
+        "Right down to that crooked star."
+      ]
+    },
+    {
+      "id": "line32",
+      "voice": "dad",
+      "prosody": "shade2",
+      "speed": 0.954,
+      "pitch": -0.41,
+      "lines": [
+        "Right down to the man who built the machine."
+      ]
+    },
+    {
+      "id": "line33",
+      "voice": "dad",
+      "prosody": "shade2",
+      "speed": 0.972,
+      "pitch": -0.65,
+      "lines": [
+        "And the machine he built inside it."
+      ]
+    },
+    {
+      "id": "line34",
+      "voice": "dad",
+      "prosody": "shade3",
+      "speed": 0.98,
+      "pitch": -0.34,
+      "lines": [
+        "Then I heard June again."
+      ]
+    },
+    {
+      "id": "line35",
+      "voice": "dad",
+      "prosody": "shade3",
+      "speed": 0.932,
+      "pitch": -0.44,
+      "lines": [
+        "From the next window.",
+        0.56,
+        {
+          "text": "And the next.",
+          "gain": 0.87,
+          "pitch": -0.73
+        }
+      ]
+    },
+    {
+      "id": "line36",
+      "voice": "dad",
+      "prosody": "shade3",
+      "speed": 0.927,
+      "pitch": -0.42,
+      "lines": [
+        "She'd heard another father knock,",
+        0.19,
+        {
+          "text": "just a little ahead of me.",
+          "pitch": -0.76,
+          "gain": 0.93
+        }
+      ]
+    },
+    {
+      "id": "line37",
+      "voice": "dad",
+      "prosody": "shade3",
+      "speed": 0.922,
+      "pitch": -0.82,
+      "lines": [
+        "We were the people, the train was thinking about."
+      ]
+    },
+    {
+      "id": "line38",
+      "voice": "dad",
+      "prosody": "shade1",
+      "speed": 1.022,
+      "pitch": -0.37,
+      "lines": [
+        "When the doors closed, the rehearsal would end."
+      ]
+    },
+    {
+      "id": "line39",
+      "voice": "dad",
+      "prosody": "shade3",
+      "speed": 0.948,
+      "pitch": -0.53,
+      "lines": [
+        "June turned to a window I hadn't noticed."
+      ]
+    },
+    {
+      "id": "line40",
+      "voice": "dad",
+      "prosody": "shade3",
+      "speed": 0.901,
+      "pitch": -0.76,
+      "lines": [
+        "Yours."
+      ]
+    },
+    {
+      "id": "line41",
+      "voice": "june",
+      "prosody": "juneTone",
+      "speed": 0.98,
+      "pitch": 3.37,
+      "lines": [
+        "Is anybody there?"
+      ]
+    },
+    {
+      "id": "line42",
+      "voice": "dad",
+      "prosody": "shade3",
+      "speed": 0.885,
+      "pitch": -0.69,
+      "lines": [
+        "Somebody held the door."
+      ]
+    }
+  ]
+}

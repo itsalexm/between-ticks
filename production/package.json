@@ -1,0 +1,13 @@
+{
+  "name": "between-ticks-production",
+  "description": "Blender, WebGL 2 and sound sources for the cinematic edition of Between Ticks",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "test": "node tools/check.cjs",
+    "start": "node work/echo/instant/serve.cjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#020203">
+<meta name="color-scheme" content="dark">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<title>Between Ticks</title>
+<meta name="description" content="A father waves goodbye. Between two ticks of a station clock, a machine lives through the future. A short film about artificial intelligence and time.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Between Ticks">
+<meta property="og:description" content="How much of the future can fit inside a second? A short film about artificial intelligence and time.">
+<meta property="og:image" content="@ROOT@share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A father and his daughter wave through a rain-streaked train window.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Between Ticks">
+<meta name="twitter:description" content="How much of the future can fit inside a second? A short film about artificial intelligence and time.">
+<meta name="twitter:image" content="@ROOT@share.jpg">
+<meta name="twitter:image:alt" content="A father and his daughter wave through a rain-streaked train window.">
+<link href="credits.txt" rel="author">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%23100e11'/%3E%3Cpath fill='%23ffe0a3' d='M32 5 39 24 60 25 44 38 49 58 32 46 15 58 20 38 4 25 25 24Z'/%3E%3C/svg%3E">
+<style>@CSS@</style>
+</head>
+<body>
+<main id="screen" aria-label="Between Ticks, a short film" data-state="cover">
+ <div id="stage">
+   <video id="picture" preload="metadata" aria-label="Between Ticks" playsinline webkit-playsinline disablepictureinpicture disableremoteplayback></video>
+   <picture id="finishCard" aria-hidden="true" hidden><source media="(max-aspect-ratio: 961/1000)" srcset="@LASTPHONE@"><img alt="" src="@LASTWIDE@"></picture>
+ </div>
+ <canvas id="continuity" aria-hidden="true" width="1" height="1" hidden></canvas>
+ <div id="surface"></div>
+ <div id="caption" aria-live="off" hidden></div>
+ <div id="transport" role="group" aria-label="Playback controls" hidden>
+  <div id="playline">
+   <canvas id="peek" aria-hidden="true" hidden></canvas>
+   <input id="seek" aria-label="Seek" type="range" min="0" max="216" step="0.01" value="0">
+  </div>
+  <div id="bar">
+   <button id="play" type="button" aria-label="Pause" aria-keyshortcuts="Space K"><svg viewBox="0 0 24 24" aria-hidden="true"></svg></button>
+   <div class="flex"></div>
+   <div id="pace">
+    <button id="speed" type="button" aria-label="Playback speed" aria-controls="rates" aria-expanded="false">1×</button>
+    <div id="rates" role="group" aria-label="Playback speed" hidden></div>
+   </div>
+   <button id="cc" type="button" aria-label="Captions" aria-pressed="false" aria-keyshortcuts="C">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="1.8" y="4.8" width="20.4" height="14.4" rx="2.7"/><path d="M10.55 10a2.72 3.15 0 1 0 0 4m7.51-4a2.72 3.15 0 1 0 0 4" stroke-width="1.6"/></svg>
+   </button>
+   <div id="mixer">
+    <button id="speaker" type="button" aria-label="Mute" aria-keyshortcuts="M"><svg viewBox="0 0 24 24" aria-hidden="true"></svg></button>
+    <input id="loudness" type="range" min="0" max="1" step="0.01" value="1" aria-label="Volume">
+   </div>
+   <button id="expand" type="button" aria-label="Full screen" aria-keyshortcuts="F"><svg viewBox="0 0 24 24" aria-hidden="true"></svg></button>
+  </div>
+ </div>
+ <div id="still" aria-hidden="true" hidden><i></i></div>
+ <div id="fault" role="alert" hidden><p id="message"></p><button id="retry">Try again</button></div>
+ <div id="cover">
+   <picture><source media="(max-aspect-ratio: 4/5)" srcset="@NARROW@"><img src="@WIDE@" fetchpriority="high" alt=""></picture>
+   <canvas id="cinders" aria-hidden="true"></canvas>
+   <div id="print">
+    <h1 aria-label="Between Ticks">@WORDMARK@</h1>
+    <div id="editions" role="group" aria-label="Watch the film">
+     <button id="start" type="button"><svg aria-hidden="true" viewBox="0 0 34 34"><path d="M8 5.2q0-1.5 1.43-.69L29 16.25q1.18.75 0 1.5L9.43 29.49Q8 30.34 8 28.8Z"/></svg><span>Play film</span></button>
+     <button id="narration" aria-pressed="false" type="button" hidden><svg aria-hidden="true" viewBox="0 0 26 26"><path d="M2 11v4M7.5 6v14M13 2v22M18.5 8v10M24 11v4"/></svg><span>Narration</span><small>Off</small></button>
+     <button id="replay" type="button" hidden><svg aria-hidden="true" viewBox="0 0 26 26"><path d="M4 9A10 10 0 1 1 4 17M4 3v6h6"/></svg><span>Replay</span></button>
+     <button id="home" type="button" hidden><svg aria-hidden="true" viewBox="0 0 26 26"><path d="M21.5 13H4.5l7-7m-7 7 7 7"/></svg><span>Title screen</span></button>
+    </div>
+   </div>
+ </div>
+ <div id="announce" aria-live="polite" aria-atomic="true" class="visually-hidden"></div>
+ <noscript>This film needs JavaScript.</noscript>
+</main>
+@FILM@
+<script>(()=>{'use strict'
+@JS@
+})();</script>
+</body>
+</html>

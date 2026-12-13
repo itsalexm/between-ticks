@@ -1,0 +1,321 @@
+{
+  "after": {
+    "actions": 617,
+    "bytes": 44610964,
+    "fps": 24,
+    "frames": [
+      1,
+      180
+    ],
+    "lettering": 0,
+    "objects": 701,
+    "packed": [
+      "couple.png",
+      "face.png"
+    ],
+    "resolution": [
+      1920,
+      1440
+    ],
+    "samples": 39
+  },
+  "ascent": {
+    "actions": 1049,
+    "bytes": 18944407,
+    "fps": 24,
+    "frames": [
+      1,
+      24
+    ],
+    "lettering": 62,
+    "objects": 1148,
+    "packed": [
+      "commuters.png"
+    ],
+    "resolution": [
+      1920,
+      1440
+    ],
+    "samples": 32
+  },
+  "close": {
+    "actions": 531,
+    "bytes": 3929135,
+    "fps": 24,
+    "frames": [
+      1,
+      144
+    ],
+    "lettering": 0,
+    "objects": 581,
+    "packed": [],
+    "resolution": [
+      1920,
+      1440
+    ],
+    "samples": 22
+  },
+  "commute": {
+    "actions": 609,
+    "bytes": 13910971,
+    "fps": 24,
+    "frames": [
+      1,
+      72
+    ],
+    "lettering": 62,
+    "objects": 734,
+    "packed": [
+      "commuters.png"
+    ],
+    "resolution": [
+      1920,
+      1440
+    ],
+    "samples": 31
+  },
+  "desk": {
+    "actions": 11,
+    "bytes": 4674092,
+    "fps": 24,
+    "frames": [
+      1,
+      288
+    ],
+    "lettering": 8,
+    "objects": 247,
+    "packed": [
+      "star.png"
+    ],
+    "resolution": [
+      1920,
+      1440
+    ],
+    "samples": 31
+  },
+  "echo": {
+    "actions": 129,
+    "bytes": 21845492,
+    "fps": 24,
+    "frames": [
+      1,
+      120
+    ],
+    "lettering": 0,
+    "objects": 214,
+    "packed": [
+      "face.png"
+    ],
+    "resolution": [
+      1920,
+      1440
+    ],
+    "samples": 24
+  },
+  "enamel": {
+    "actions": 1667,
+    "bytes": 12610749,
+    "fps": 24,
+    "frames": [
+      1,
+      144
+    ],
+    "lettering": 51,
+    "objects": 1892,
+    "packed": [],
+    "resolution": [
+      1920,
+      1440
+    ],
+    "samples": 16
+  },
+  "first": {
+    "actions": 4,
+    "bytes": 3181599,
+    "fps": 24,
+    "frames": [
+      1,
+      192
+    ],
+    "lettering": 12,
+    "objects": 240,
+    "packed": [
+      "first.png"
+    ],
+    "resolution": [
+      1920,
+      1440
+    ],
+    "samples": 32
+  },
+  "goodbye": {
+    "actions": 612,
+    "bytes": 36990513,
+    "fps": 24,
+    "frames": [
+      1,
+      288
+    ],
+    "lettering": 0,
+    "objects": 697,
+    "packed": [
+      "couple.png",
+      "face.png"
+    ],
+    "resolution": [
+      1920,
+      1440
+    ],
+    "samples": 35
+  },
+  "lift": {
+    "actions": 1027,
+    "bytes": 18912848,
+    "fps": 24,
+    "frames": [
+      1,
+      24
+    ],
+    "lettering": 62,
+    "objects": 1148,
+    "packed": [
+      "commuters.png"
+    ],
+    "resolution": [
+      1920,
+      1440
+    ],
+    "samples": 31
+  },
+  "meridian": {
+    "actions": 212,
+    "bytes": 13481266,
+    "fps": 24,
+    "frames": [
+      1,
+      144
+    ],
+    "lettering": 0,
+    "objects": 286,
+    "packed": [
+      "face.png"
+    ],
+    "resolution": [
+      810,
+      486
+    ],
+    "samples": 18
+  },
+  "other": {
+    "actions": 129,
+    "bytes": 21968810,
+    "fps": 24,
+    "frames": [
+      1,
+      96
+    ],
+    "lettering": 0,
+    "objects": 214,
+    "packed": [
+      "face.png"
+    ],
+    "resolution": [
+      528,
+      396
+    ],
+    "samples": 8
+  },
+  "pane": {
+    "actions": 128,
+    "bytes": 21970500,
+    "fps": 24,
+    "frames": [
+      1,
+      216
+    ],
+    "lettering": 0,
+    "objects": 213,
+    "packed": [
+      "face.png"
+    ],
+    "resolution": [
+      1920,
+      1440
+    ],
+    "samples": 19
+  },
+  "recall": {
+    "actions": 128,
+    "bytes": 21858057,
+    "fps": 24,
+    "frames": [
+      1,
+      120
+    ],
+    "lettering": 0,
+    "objects": 213,
+    "packed": [
+      "face.png"
+    ],
+    "resolution": [
+      1920,
+      1440
+    ],
+    "samples": 18
+  },
+  "redline": {
+    "actions": 294,
+    "bytes": 14146199,
+    "fps": 24,
+    "frames": [
+      1,
+      144
+    ],
+    "lettering": 0,
+    "objects": 386,
+    "packed": [
+      "face.png"
+    ],
+    "resolution": [
+      1000,
+      600
+    ],
+    "samples": 26
+  },
+  "swoop": {
+    "actions": 1031,
+    "bytes": 19520621,
+    "fps": 24,
+    "frames": [
+      1,
+      24
+    ],
+    "lettering": 63,
+    "objects": 1158,
+    "packed": [
+      "commuters.png"
+    ],
+    "resolution": [
+      1920,
+      1440
+    ],
+    "samples": 31
+  },
+  "terminal": {
+    "actions": 1667,
+    "bytes": 12608435,
+    "fps": 24,
+    "frames": [
+      1,
+      144
+    ],
+    "lettering": 51,
+    "objects": 1892,
+    "packed": [],
+    "resolution": [
+      1920,
+      1440
+    ],
+    "samples": 22
+  }
+}

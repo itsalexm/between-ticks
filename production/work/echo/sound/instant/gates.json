@@ -1,0 +1,79 @@
+{
+  "clock": "media",
+  "durationSeconds": 216,
+  "framesPerSecond": 24,
+  "frameOrigin": 0,
+  "timecodeFormat": "HH:MM:SS:FF",
+  "masterSampleRate": 48000,
+  "masterSamplesPerFrame": 2000,
+  "holdLoopSeconds": 8,
+  "holdSampleRate": 24000,
+  "voiceover": {
+    "timing": "Use the media clock for future ElevenLabs takes. Each gate can hold for an unknown amount of real time. Keep that wait out of the recorded timeline.",
+    "editing": "The suggested silent windows leave space for the interaction. Split close lines into separate takes on either side of a window. Start any post-gate take only when the film resumes.",
+    "seek": "Cancel previous playback when seeking. Align the next take to the new media time."
+  },
+  "gates": [
+    {
+      "id": "clock",
+      "frame": 730,
+      "timecode": "00:00:30:10",
+      "mediaSeconds": 30.416666667,
+      "masterSample": 1460000,
+      "loop": "hold-clock.wav",
+      "stationarySeconds": [30.251, 30.464],
+      "suggestedVoiceGapSeconds": [29.75, 31.0]
+    },
+    {
+      "id": "socket",
+      "frame": 1223,
+      "timecode": "00:00:50:23",
+      "mediaSeconds": 50.958333333,
+      "masterSample": 2446000,
+      "loop": "hold-socket.wav",
+      "stationarySeconds": [50.71, 51.136],
+      "suggestedVoiceGapSeconds": [50.416666667, 51.458333333]
+    },
+    {
+      "id": "grid",
+      "frame": 1688,
+      "timecode": "00:01:10:08",
+      "mediaSeconds": 70.333333333,
+      "masterSample": 3376000,
+      "loop": "hold-grid.wav",
+      "stationarySeconds": [70.131, 70.516],
+      "suggestedVoiceGapSeconds": [69.791666667, 70.916666667]
+    },
+    {
+      "id": "crystal",
+      "frame": 2354,
+      "timecode": "00:01:38:02",
+      "mediaSeconds": 98.083333333,
+      "masterSample": 4708000,
+      "loop": "hold-crystal.wav",
+      "stationarySeconds": [97.849, 98.286],
+      "suggestedVoiceGapSeconds": [97.541666667, 98.666666667]
+    },
+    {
+      "id": "dawn",
+      "frame": 2990,
+      "timecode": "00:02:04:14",
+      "mediaSeconds": 124.583333333,
+      "masterSample": 5980000,
+      "loop": "hold-dawn.wav",
+      "stationarySeconds": [124.373, 124.709],
+      "suggestedVoiceGapSeconds": [124.0, 125.291666667]
+    },
+    {
+      "id": "wave",
+      "frame": 4032,
+      "timecode": "00:02:48:00",
+      "mediaSeconds": 168,
+      "masterSample": 8064000,
+      "loop": "hold-wave.wav",
+      "stationarySeconds": [167.586, 168.369],
+      "suggestedVoiceGapSeconds": [167.25, 168.791666667],
+      "interactiveOnly": ["tap-first.wav", "tap-second.wav"]
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "out": "alternates",
+  "voices": {
+    "dad": {
+      "am_michael": 0.54,
+      "am_onyx": 0.41,
+      "bm_george": 0.05
+    },
+    "shade0": {
+      "am_michael": 0.32,
+      "am_onyx": 0.4,
+      "af_heart": 0.12,
+      "af_nicole": 0.16
+    },
+    "shade1": {
+      "am_michael": 0.17,
+      "am_onyx": 0.47,
+      "af_heart": 0.11,
+      "af_nicole": 0.25
+    },
+    "shade2": {
+      "am_michael": 0.12,
+      "am_onyx": 0.43,
+      "af_heart": 0.08,
+      "af_nicole": 0.37
+    },
+    "shade3": {
+      "am_michael": 0.035,
+      "am_onyx": 0.479,
+      "af_nicole": 0.486
+    },
+    "june": {
+      "af_heart": 0.26,
+      "af_nicole": 0.54,
+      "af_bella": 0.2
+    },
+    "juneTone": {
+      "af_heart": 0.11,
+      "af_nicole": 0.81,
+      "af_bella": 0.08
+    },
+    "quiet": {
+      "am_michael": 0.51,
+      "am_onyx": 0.49
+    },
+    "calm": {
+      "am_michael": 0.52,
+      "am_onyx": 0.19,
+      "af_heart": 0.15,
+      "af_nicole": 0.14
+    },
+    "grief": {
+      "am_michael": 0.17,
+      "am_onyx": 0.43,
+      "af_nicole": 0.39
+    },
+    "faint": {
+      "am_onyx": 0.55,
+      "am_michael": 0.16,
+      "af_nicole": 0.29
+    },
+    "hushed": {
+      "am_onyx": 0.17,
+      "af_nicole": 0.83
+    }
+  },
+  "takes": [
+    {
+      "id": "line35c",
+      "voice": "dad",
+      "prosody": "shade1",
+      "speed": 0.925,
+      "pitch": -0.54,
+      "lines": [
+        "From the next window... and the next."
+      ]
+    },
+    {
+      "id": "line35d",
+      "voice": "dad",
+      "prosody": "calm",
+      "speed": 0.969,
+      "pitch": -0.49,
+      "lines": [
+        "From the next window.",
+        0.71,
+        "And the next."
+      ]
+    },
+    {
+      "id": "line40c",
+      "voice": "dad",
+      "prosody": "faint",
+      "speed": 0.921,
+      "pitch": -0.47,
+      "lines": [
+        "June turned to a window I hadn't noticed... Yours."
+      ]
+    },
+    {
+      "id": "line40d",
+      "voice": "dad",
+      "prosody": "shade1",
+      "speed": 0.97,
+      "pitch": -0.53,
+      "lines": [
+        "A window I hadn't noticed. Yours."
+      ]
+    },
+    {
+      "id": "line40e",
+      "voice": "dad",
+      "prosody": "shade2",
+      "speed": 0.95,
+      "pitch": -0.49,
+      "lines": [
+        "And it was... yours."
+      ]
+    },
+    {
+      "id": "line42c",
+      "voice": "dad",
+      "prosody": "calm",
+      "speed": 0.919,
+      "pitch": -0.54,
+      "lines": [
+        "Somebody held the door."
+      ]
+    },
+    {
+      "id": "line42d",
+      "voice": "dad",
+      "prosody": "shade2",
+      "speed": 0.954,
+      "pitch": -0.68,
+      "lines": [
+        "Somebody... held the door."
+      ]
+    }
+  ]
+}

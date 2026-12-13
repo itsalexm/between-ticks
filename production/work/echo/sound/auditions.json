@@ -1,0 +1,164 @@
+{
+  "out": "auditions",
+  "takes": [
+    {
+      "id": "father",
+      "voice": "father",
+      "speed": 0.932,
+      "pitch": -0.19,
+      "lang": "en-us",
+      "lines": [
+        "She always saved me the window seat.",
+        0.32,
+        {
+          "text": "I never told her I was afraid of heights.",
+          "speed": 0.976,
+          "gain": 0.87
+        }
+      ],
+      "effects": [
+        "close",
+        "phone"
+      ]
+    },
+    {
+      "id": "father_soft",
+      "voice": "father_soft",
+      "speed": 0.932,
+      "pitch": -0.19,
+      "lang": "en-us",
+      "lines": [
+        "She always saved me the window seat.",
+        0.32,
+        {
+          "text": "I never told her I was afraid of heights.",
+          "speed": 0.976,
+          "gain": 0.87
+        }
+      ],
+      "effects": [
+        "close",
+        "phone"
+      ]
+    },
+    {
+      "id": "father_dry",
+      "voice": "father_dry",
+      "speed": 0.932,
+      "pitch": -0.19,
+      "lang": "en-us",
+      "lines": [
+        "She always saved me the window seat.",
+        0.32,
+        {
+          "text": "I never told her I was afraid of heights.",
+          "speed": 0.976,
+          "gain": 0.87
+        }
+      ],
+      "effects": [
+        "close",
+        "phone"
+      ]
+    },
+    {
+      "id": "father_uk",
+      "voice": "father_uk",
+      "speed": 0.932,
+      "pitch": -0.19,
+      "lang": "en-gb",
+      "lines": [
+        "She always saved me the window seat.",
+        0.32,
+        {
+          "text": "I never told her I was afraid of heights.",
+          "speed": 0.976,
+          "gain": 0.87
+        }
+      ],
+      "effects": [
+        "close",
+        "phone"
+      ]
+    },
+    {
+      "id": "daughter",
+      "voice": "daughter",
+      "speed": 0.965,
+      "lines": [
+        {
+          "text": "Hey, Dad.",
+          "gain": 0.9
+        },
+        0.23,
+        "The train's coming.",
+        0.17,
+        {
+          "text": "I saved you the window seat.",
+          "speed": 0.928
+        }
+      ],
+      "effects": [
+        "close",
+        "phone"
+      ]
+    },
+    {
+      "id": "daughter_soft",
+      "voice": "daughter_soft",
+      "speed": 0.965,
+      "lines": [
+        {
+          "text": "Hey, Dad.",
+          "gain": 0.9
+        },
+        0.23,
+        "The train's coming.",
+        0.17,
+        {
+          "text": "I saved you the window seat.",
+          "speed": 0.928
+        }
+      ],
+      "effects": [
+        "close",
+        "phone"
+      ]
+    },
+    {
+      "id": "af_nicole",
+      "voice": "af_nicole",
+      "speed": 0.965,
+      "lines": [
+        {
+          "text": "Hey, Dad.",
+          "gain": 0.9
+        },
+        0.23,
+        "The train's coming.",
+        0.17,
+        {
+          "text": "I saved you the window seat.",
+          "speed": 0.928
+        }
+      ],
+      "effects": [
+        "close",
+        "phone"
+      ]
+    },
+    {
+      "id": "platform",
+      "voice": "platform",
+      "speed": 0.96,
+      "lines": [
+        "Your attention, please.",
+        0.33,
+        "The next train will not be stopping here."
+      ],
+      "effects": [
+        "pa"
+      ]
+    }
+  ]
+}

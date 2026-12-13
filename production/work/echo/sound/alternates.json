@@ -1,0 +1,333 @@
+{
+  "out": "alternates",
+  "voices": {
+    "dad": {
+      "am_michael": 0.54,
+      "am_onyx": 0.41,
+      "bm_george": 0.05
+    },
+    "shade0": {
+      "am_michael": 0.32,
+      "am_onyx": 0.4,
+      "af_heart": 0.12,
+      "af_nicole": 0.16
+    },
+    "shade1": {
+      "am_michael": 0.17,
+      "am_onyx": 0.47,
+      "af_heart": 0.11,
+      "af_nicole": 0.25
+    },
+    "shade2": {
+      "am_michael": 0.12,
+      "am_onyx": 0.43,
+      "af_heart": 0.08,
+      "af_nicole": 0.37
+    },
+    "shade3": {
+      "am_michael": 0.035,
+      "am_onyx": 0.479,
+      "af_nicole": 0.486
+    },
+    "june": {
+      "af_heart": 0.26,
+      "af_nicole": 0.54,
+      "af_bella": 0.2
+    },
+    "juneTone": {
+      "af_heart": 0.11,
+      "af_nicole": 0.81,
+      "af_bella": 0.08
+    },
+    "quiet": {
+      "am_michael": 0.51,
+      "am_onyx": 0.49
+    },
+    "calm": {
+      "am_michael": 0.52,
+      "am_onyx": 0.19,
+      "af_heart": 0.15,
+      "af_nicole": 0.14
+    },
+    "grief": {
+      "am_michael": 0.17,
+      "am_onyx": 0.43,
+      "af_nicole": 0.39
+    },
+    "faint": {
+      "am_onyx": 0.55,
+      "am_michael": 0.16,
+      "af_nicole": 0.29
+    },
+    "hushed": {
+      "am_onyx": 0.17,
+      "af_nicole": 0.83
+    }
+  },
+  "takes": [
+    {
+      "id": "line01",
+      "voice": "dad",
+      "prosody": "hushed",
+      "speed": 1.01,
+      "pitch": -0.41,
+      "lines": [
+        "Listen."
+      ]
+    },
+    {
+      "id": "line02",
+      "voice": "dad",
+      "prosody": "calm",
+      "speed": 0.962,
+      "pitch": -0.55,
+      "lines": [
+        "That's my daughter, June."
+      ]
+    },
+    {
+      "id": "line05",
+      "voice": "dad",
+      "prosody": "faint",
+      "speed": 0.988,
+      "pitch": -0.37,
+      "lines": [
+        "I knock twice... I'm here."
+      ]
+    },
+    {
+      "id": "line05b",
+      "voice": "dad",
+      "prosody": "calm",
+      "speed": 1.02,
+      "pitch": -0.36,
+      "lines": [
+        "I knock twice.",
+        0.13,
+        {
+          "text": "I'm here.",
+          "speed": 1.03,
+          "gain": 0.9
+        }
+      ]
+    },
+    {
+      "id": "line06",
+      "voice": "dad",
+      "prosody": "faint",
+      "speed": 0.955,
+      "pitch": -0.28,
+      "lines": [
+        "Three back means... me too."
+      ]
+    },
+    {
+      "id": "line06b",
+      "voice": "dad",
+      "prosody": "calm",
+      "speed": 1.03,
+      "pitch": -0.21,
+      "lines": [
+        "Three back means,",
+        0.05,
+        {
+          "text": "Me, too.",
+          "speed": 1.027,
+          "gain": 0.95,
+          "prosody": "calm"
+        }
+      ]
+    },
+    {
+      "id": "line07",
+      "voice": "dad",
+      "prosody": "calm",
+      "speed": 1.01,
+      "pitch": -0.48,
+      "lines": [
+        "Hear it again."
+      ]
+    },
+    {
+      "id": "line08",
+      "voice": "dad",
+      "prosody": "calm",
+      "speed": 0.925,
+      "pitch": -0.47,
+      "lines": [
+        "She answered before I knocked."
+      ]
+    },
+    {
+      "id": "line10",
+      "voice": "dad",
+      "prosody": "shade1",
+      "speed": 0.956,
+      "pitch": -0.44,
+      "lines": [
+        "Before we let a train leave, it makes the whole trip in a copy of the city."
+      ]
+    },
+    {
+      "id": "line20",
+      "voice": "dad",
+      "prosody": "calm",
+      "speed": 1.046,
+      "pitch": -0.53,
+      "lines": [
+        "Nobody looked up."
+      ]
+    },
+    {
+      "id": "line21",
+      "voice": "dad",
+      "prosody": "faint",
+      "speed": 0.879,
+      "pitch": -0.37,
+      "lines": [
+        "Between ticks, it rehearsed the morning rush."
+      ]
+    },
+    {
+      "id": "line25",
+      "voice": "dad",
+      "prosody": "grief",
+      "speed": 0.913,
+      "pitch": -0.51,
+      "lines": [
+        "Years ago, I came running down those stairs."
+      ]
+    },
+    {
+      "id": "line28",
+      "voice": "dad",
+      "prosody": "grief",
+      "speed": 0.87,
+      "pitch": -0.66,
+      "lines": [
+        "That was June's mother."
+      ]
+    },
+    {
+      "id": "line29",
+      "voice": "dad",
+      "prosody": "faint",
+      "speed": 0.932,
+      "pitch": -0.48,
+      "lines": [
+        "If that train had left on time,",
+        0.34,
+        {
+          "text": "my little girl wouldn't exist.",
+          "gain": 0.89,
+          "pitch": -0.87,
+          "prosody": "shade3"
+        }
+      ]
+    },
+    {
+      "id": "line35",
+      "voice": "dad",
+      "prosody": "shade2",
+      "speed": 0.962,
+      "pitch": -0.45,
+      "lines": [
+        "From the next window.",
+        0.68,
+        {
+          "text": "And the next.",
+          "gain": 0.79,
+          "pitch": -0.61,
+          "speed": 0.987,
+          "prosody": "shade1"
+        }
+      ]
+    },
+    {
+      "id": "line37",
+      "voice": "dad",
+      "prosody": "grief",
+      "speed": 0.894,
+      "pitch": -0.81,
+      "lines": [
+        "We were the people... the train was thinking about."
+      ]
+    },
+    {
+      "id": "line40",
+      "voice": "dad",
+      "prosody": "shade0",
+      "speed": 0.981,
+      "pitch": -0.81,
+      "lines": [
+        "Yours."
+      ]
+    },
+    {
+      "id": "line40b",
+      "voice": "dad",
+      "prosody": "hushed",
+      "speed": 1.048,
+      "pitch": -0.79,
+      "lines": [
+        "Yours."
+      ]
+    },
+    {
+      "id": "line41",
+      "voice": "af_nicole",
+      "prosody": "af_nicole",
+      "speed": 0.912,
+      "pitch": 3.7,
+      "lines": [
+        "Is anybody there?"
+      ]
+    },
+    {
+      "id": "line41b",
+      "voice": {
+        "af_nicole": 0.76,
+        "af_heart": 0.24
+      },
+      "prosody": "juneTone",
+      "speed": 0.927,
+      "pitch": 3.7,
+      "lines": [
+        "Is anybody there?"
+      ]
+    },
+    {
+      "id": "line41c",
+      "voice": "af_nicole",
+      "prosody": {
+        "af_nicole": 0.7,
+        "af_heart": 0.3
+      },
+      "speed": 0.88,
+      "pitch": 3.84,
+      "lines": [
+        "Is anybody there?"
+      ]
+    },
+    {
+      "id": "line42",
+      "voice": "dad",
+      "prosody": "faint",
+      "speed": 0.913,
+      "pitch": -0.49,
+      "lines": [
+        "Somebody held the door."
+      ]
+    },
+    {
+      "id": "line42b",
+      "voice": "dad",
+      "prosody": "shade1",
+      "speed": 0.933,
+      "pitch": -0.33,
+      "lines": [
+        "Somebody held the door."
+      ]
+    }
+  ]
+}

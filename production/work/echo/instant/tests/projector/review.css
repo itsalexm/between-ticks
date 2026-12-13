@@ -1,0 +1,52 @@
+/* Private review format. The film itself has no scene menu. */
+body.review{background:#090909}
+#wall{position:fixed;inset:0;overflow:auto;z-index:30;background:#090909;overscroll-behavior:contain;scrollbar-color:#594732 #090909}
+#wall section{width:min(92vw,1400px,calc(191vh - 140px));min-height:100%;margin:auto;display:flex;flex-direction:column;justify-content:center;padding:clamp(23px,5vh,60px) 0;gap:clamp(20px,3.2vh,47px)}
+#wall header{display:flex;align-items:flex-end;gap:16px;justify-content:space-between}
+#wall .wordmark{width:clamp(145px,15vw,224px);filter:none}
+#wall p{color:#beb9af;font-size:clamp(12px,1vw,16px);letter-spacing:.011em;max-width:23em;text-wrap:balance;text-align:right;margin:0 0 .22em}
+#options{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(20px,3.4vh,54px) clamp(14px,1.7vw,30px)}
+#options button{display:flex;flex-direction:column;align-items:stretch;text-align:left;gap:10px;color:#f5efe4;max-width:100%;min-width:0;position:relative}
+#options i{display:block;aspect-ratio:2.1;background-size:cover;background-position:center;width:100%;transition:transform .47s ease,filter .38s;filter:brightness(.935)}
+#options button>span{display:flex;align-items:center;gap:5px;justify-content:space-between}
+#options strong{font:700 clamp(20px,1.86vw,37px)/1.06 var(--type);letter-spacing:-.049em}
+#options small{color:#d4cabe;font-size:clamp(11px,1vw,15px);text-align:right}
+#options i{display:block;overflow:hidden;background-color:#0b1016}
+#options button:is(:hover,:focus-visible) i{transform:scale(1.037);filter:none}
+#options button:is(:hover,:focus-visible) strong{color:#f0ce97}
+#tray{pointer-events:none;position:absolute;z-index:15;inset:0 0 auto;display:flex;padding:max(6px,env(safe-area-inset-top)) 2.8vw 22px;align-items:center;justify-content:space-between;background:linear-gradient(#020308ad,transparent)}
+#tray div{display:flex;gap:clamp(8px,1vw,21px)}
+#tray button{pointer-events:auto;font:500 clamp(12px,1vw,16px)/1.2 var(--type);color:white;gap:7px;padding:0 5px;transition:opacity .25s;letter-spacing:.01em;text-shadow:0 1px 6px #000}
+#tray button svg{width:18px;height:18px;stroke-width:1.6}
+#tray button[aria-pressed=false]{color:#b8af9d}
+#tray button[aria-pressed=true]{color:#ffdca5;text-decoration:underline;text-underline-offset:7px;text-decoration-thickness:1px}
+#tray #againShot{color:#f8f2e7}
+#screen:has(#invitation[data-busy=yes]) #tray{opacity:0}
+#screen[data-look=quiet] #invitation:before{background:linear-gradient(0deg,#010207ce,transparent 23%)}
+#screen[data-look=quiet] #invitation #cue{inset:auto 0 max(6.9%,calc(16px + var(--safe)));text-align:center;transform:none;max-width:none}
+#screen[data-look=quiet]:not(.quiet) #invitation #cue{bottom:max(10.7%,calc(var(--safe) + 79px))}
+#screen[data-look=quiet] #prompt{display:none}
+#screen[data-look=quiet] #detail{font:500 clamp(15px,calc(var(--film-width)*.0176),36px)/1.17 var(--type);color:#fff8ea;letter-spacing:-.023em;justify-content:center;max-width:95%;margin:0 auto;animation-delay:.06s;text-shadow:0 1px 8px #000,0 0 32px #0008}
+#screen[data-aperture=phone] #invitation #cue{bottom:7.4%}
+#screen[data-aperture=phone][data-look=quiet] #invitation #cue{bottom:7.4%}
+#screen[data-look=quiet] #invitation #cue{bottom:7.9%}
+#screen[data-aperture=phone] #invitation[data-act=socket] #cue{bottom:4.4%}
+#transport,#cover{display:none!important}
+@media(max-width:880px),(max-height:565px){
+ #wall section{width:91vw}
+ #options button>span{align-items:flex-start;flex-direction:column}
+ #options small{text-align:left}
+}
+@media(max-width:680px){
+ #wall header{flex-direction:column;align-items:flex-start;gap:9px}
+ #wall section{width:90vw;gap:23px}
+ #wall .wordmark{width:39vw}
+ #wall p{text-align:left;max-width:none}
+ #options{grid-template-columns:repeat(2,1fr);gap:23px 14px}
+ #options i{aspect-ratio:1.45}
+ #options small{font-size:11px}
+ #tray button{font-size:12px;padding:0 2px}
+ #tray div{gap:10px}
+ #tray button svg{width:15px}
+}
+@media(max-width:365px){#tray button{font-size:11px}#tray div{gap:6px}}

@@ -1,0 +1,12 @@
+* -text
+*.blend binary
+*.bin binary
+*.jpg binary
+*.png binary
+*.woff2 binary
+*.vtt text eol=lf
+*.frag linguist-language=GLSL
+*.vert linguist-language=GLSL
+*.glsl linguist-language=GLSL
+work/echo/real/cab.json linguist-generated=true
+work/echo/real/coach.json linguist-generated=true

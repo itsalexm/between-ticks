@@ -1,0 +1,27 @@
+BETWEEN TICKS
+A short film
+
+Picture and sound
+Original WebGL animation and Blender scenes. The train adapts the Night Line model, and the station crowd draws on the facial models from Tower of Jewels. Character textures and the storm sky were generated with OpenAI. The score and sound effects were composed and synthesized for the film.
+
+Earth and sky
+Black Marble 2016, tiles A1 and B1. NASA Earth Observatory images by Joshua Stevens, using Suomi NPP VIIRS data from Miguel Román, NASA Goddard Space Flight Center. Cropped, joined and relit for the nighttime approach to North America.
+https://science.nasa.gov/earth/earth-observatory/earth-at-night/maps/
+
+Earth by day and night, clouds, surface relief, reflectivity and stars by INOVE / Solar System Scope. Maps were combined and relit for the film under Creative Commons Attribution 4.0 International.
+https://www.solarsystemscope.com/textures/
+https://creativecommons.org/licenses/by/4.0/
+
+Materials and reflections
+Poly Haven, CC0
+Kloppenheim 06 sky     https://polyhaven.com/a/kloppenheim_06
+Metal Plate 02         https://polyhaven.com/a/metal_plate_02
+Concrete Wall 007      https://polyhaven.com/a/concrete_wall_007
+
+Lettering
+Station signs, street lettering and posters use Bahnschrift, Consolas, Arial and Georgia. The opening wordmark was drawn for this film. The player and closing titles use DM Sans. Copyright 2014 The DM Sans Project Authors (https://github.com/googlefonts/dm-fonts). Licensed under the SIL Open Font License 1.1. The license accompanies the fonts in the HTML.
+
+Black hole references
+The black hole was rendered with an original WebGL shader.
+Éric Bruneton, arXiv 2010.08735     https://arxiv.org/abs/2010.08735
+Jeremy Schnittman, NASA Goddard Space Flight Center, SVS 13326     https://svs.gsfc.nasa.gov/13326/

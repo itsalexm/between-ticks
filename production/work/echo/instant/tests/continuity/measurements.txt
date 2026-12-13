@@ -1,0 +1,41 @@
+Stem residual sample count: 0 max 0
+PCM peak: -2.066446489635091
+FX restored from original, unchanged after restoration: True
+clock     at 30.416667s 380 ms RMS before -25.42 dB now -24.54 dB
+socket    at 50.958333s 380 ms RMS before -29.49 dB now -25.97 dB
+grid      at 70.333333s 380 ms RMS before -28.69 dB now -21.63 dB
+crystal   at 98.083333s 380 ms RMS before -32.37 dB now -30.68 dB
+dawn      at 124.583333s 380 ms RMS before -32.33 dB now -23.39 dB
+wave      at 168.000000s 380 ms RMS before -33.74 dB now -33.73 dB
+Changed samples outside six original fades: 0 max 0
+Final silence 200.54 to 201.34: 1
+End sample values: [0 0]
+PCM Integrated loudness:
+    I:         -14.5 LUFS
+    Threshold: -24.8 LUFS
+
+  Loudness range:
+    LRA:         7.3 LU
+    Threshold: -34.8 LUFS
+    LRA low:   -19.9 LUFS
+    LRA high:  -12.5 LUFS
+
+  True peak:
+    Peak:       -2.0 dBFS
+Decoded AAC (2, 10368000)
+AAC Integrated loudness:
+    I:         -14.5 LUFS
+    Threshold: -24.9 LUFS
+
+  Loudness range:
+    LRA:         7.3 LU
+    Threshold: -34.8 LUFS
+    LRA low:   -19.9 LUFS
+    LRA high:  -12.6 LUFS
+
+  True peak:
+    Peak:       -2.0 dBFS
+instant.wav 5efc44ad71b5d4bff7dd1277cc13d8320bd903575d5b90faee058d017b386f39
+music.wav f11c4414a6e672d8fc33d42a830f63a813da147f1740f754f7dfa95ac2a964e8
+effects.wav fd3ddbe19032464292dee9011ffd0db0d70326ab1af6843191a4368eb112c95a
+instant.m4a e5d6aa94eec3348f726010dfce0840576a4fc2776989c74b1bf01221bf89a439

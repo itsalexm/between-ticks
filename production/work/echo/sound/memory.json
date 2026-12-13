@@ -1,0 +1,141 @@
+{
+  "out": "auditions",
+  "takes": [
+    {
+      "id": "memory",
+      "voice": "father_dry",
+      "prosody": {
+        "am_onyx": 0.55,
+        "af_nicole": 0.45
+      },
+      "speed": 0.975,
+      "pitch": -0.48,
+      "lines": [
+        {
+          "text": "She'd press her nose right up against the glass."
+        },
+        0.47,
+        {
+          "text": "I can still see that little circle.",
+          "speed": 0.94,
+          "gain": 0.83,
+          "pitch": -0.76
+        }
+      ],
+      "effects": [
+        "close"
+      ]
+    },
+    {
+      "id": "halflight",
+      "voice": "father_dry",
+      "prosody": {
+        "am_michael": 0.22,
+        "af_nicole": 0.78
+      },
+      "speed": 0.975,
+      "pitch": -0.48,
+      "lines": [
+        {
+          "text": "She'd press her nose right up against the glass."
+        },
+        0.47,
+        {
+          "text": "I can still see that little circle.",
+          "speed": 0.94,
+          "gain": 0.83,
+          "pitch": -0.76
+        }
+      ],
+      "effects": [
+        "close"
+      ]
+    },
+    {
+      "id": "porch",
+      "voice": {
+        "am_onyx": 0.47,
+        "am_michael": 0.35,
+        "bm_george": 0.18
+      },
+      "prosody": {
+        "am_michael": 0.34,
+        "af_heart": 0.33,
+        "am_onyx": 0.33
+      },
+      "speed": 0.975,
+      "pitch": -0.48,
+      "lines": [
+        {
+          "text": "She'd press her nose right up against the glass."
+        },
+        0.47,
+        {
+          "text": "I can still see that little circle.",
+          "speed": 0.94,
+          "gain": 0.83,
+          "pitch": -0.76
+        }
+      ],
+      "effects": [
+        "close"
+      ]
+    },
+    {
+      "id": "hush",
+      "voice": {
+        "am_onyx": 0.58,
+        "af_nicole": 0.42
+      },
+      "prosody": {
+        "am_onyx": 0.14,
+        "af_nicole": 0.86
+      },
+      "speed": 0.975,
+      "pitch": -0.48,
+      "lines": [
+        {
+          "text": "She'd press her nose right up against the glass."
+        },
+        0.47,
+        {
+          "text": "I can still see that little circle.",
+          "speed": 0.94,
+          "gain": 0.83,
+          "pitch": -0.76
+        }
+      ],
+      "effects": [
+        "close"
+      ]
+    },
+    {
+      "id": "porcelain",
+      "voice": {
+        "am_michael": 0.73,
+        "af_nicole": 0.27
+      },
+      "prosody": {
+        "am_michael": 0.65,
+        "af_nicole": 0.35
+      },
+      "speed": 0.975,
+      "pitch": -0.48,
+      "lines": [
+        {
+          "text": "She'd press her nose right up against the glass."
+        },
+        0.47,
+        {
+          "text": "I can still see that little circle.",
+          "speed": 0.94,
+          "gain": 0.83,
+          "pitch": -0.76
+        }
+      ],
+      "effects": [
+        "close"
+      ]
+    }
+  ]
+}
