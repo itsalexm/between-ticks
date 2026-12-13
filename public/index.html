@@ -24,7 +24,8 @@
 <meta name="twitter:image" content="https://ticks.alexmichael.net/share.jpg">
 <meta name="twitter:image:alt" content="A father and his daughter wave through a rain-streaked train window.">
 <link href="credits.txt" rel="author">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%23100e11'/%3E%3Cpath fill='%23ffe0a3' d='M32 5 39 24 60 25 44 38 49 58 32 46 15 58 20 38 4 25 25 24Z'/%3E%3C/svg%3E">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <style>/*!
 Copyright 2014 The DM Sans Project Authors (https://github.com/googlefonts/dm-fonts) DMSans-Italic[opsz,wght].ttf: Copyright 2014 The DM Sans Project Authors (https://github.com/googlefonts/dm-fonts)
 
@@ -260,9 +261,22 @@ input[type=range]:is(:hover,:focus-visible,:active)::-webkit-slider-thumb{transf
 
 #cc[aria-pressed="true"]{color:#ffcb9f} #caption{text-wrap:balance;overflow-wrap:normal}
 @media(max-width:475px){#caption{max-width:94%;font-size:clamp(14px,4.52vw,20px);line-height:1.29}}
+
+/* Fixed elements at an obscured edge make WebKit paint a solid band over it, which is the
+   black strip under X's bottom bar. In portrait keep the page in flow and continue the
+   film's bottom row below it. Same fix as Undertow. */
+#above,#below{display:none;pointer-events:none}
+@media(orientation:portrait){
+ html,body{position:static;inset:auto;height:auto;overflow:visible;touch-action:pinch-zoom;scrollbar-width:none}
+ html::-webkit-scrollbar,body::-webkit-scrollbar{display:none}
+ #screen{position:relative;inset:auto;height:100vh;height:100dvh;overflow:clip}
+ #below{display:block;width:100%;height:320px}
+ #above{display:block;position:fixed;left:0;top:-240px;width:100%;height:244px;z-index:5;background:#020203;-webkit-mask-image:linear-gradient(#000 240px,#0000);mask-image:linear-gradient(#000 240px,#0000)}
+}
 </style>
 </head>
 <body>
+<div id="above" aria-hidden="true"></div>
 <main id="screen" aria-label="Between Ticks, a short film" data-state="cover">
  <div id="stage">
    <video id="picture" preload="metadata" aria-label="Between Ticks" playsinline webkit-playsinline disablepictureinpicture disableremoteplayback></video>
@@ -329,6 +343,7 @@ input[type=range]:is(:hover,:focus-visible,:active)::-webkit-slider-thumb{transf
  <div id="announce" aria-live="polite" aria-atomic="true" class="visually-hidden"></div>
  <noscript>This film needs JavaScript.</noscript>
 </main>
+<canvas id="below" width="32" height="1" aria-hidden="true"></canvas>
 <!-- embedded film -->
 <script>(()=>{'use strict'
 const backupCaptions="WEBVTT\n\n00:00:00.125 --> 00:00:02.708\n[Soft piano and footsteps]\n\n00:00:03.542 --> 00:00:05.875\n[A train roars past]\n\n00:00:10.958 --> 00:00:12.292\n[A two-note chime]\n\n00:00:12.292 --> 00:00:13.958\n[Sliding doors clunk shut]\n\n00:00:14.167 --> 00:00:17.125\n[The train motors whine higher]\n\n00:00:18.000 --> 00:00:20.958\n[Strings swell over rattling rails]\n\n00:00:23.250 --> 00:00:24.875\n[Another train rushes past]\n\n00:00:28.417 --> 00:00:30.250\n[A clock ticks]\n\n00:00:33.958 --> 00:00:36.583\n[Chiming notes quicken]\n\n00:00:40.583 --> 00:00:42.333\n[Train wheels thunder past]\n\n00:00:46.000 --> 00:00:48.583\n[A low electronic pulse]\n\n00:00:53.167 --> 00:00:55.625\n[High chimes echo over the bass]\n\n00:01:04.208 --> 00:01:07.333\n[Rapid notes climb in pitch]\n\n00:01:10.958 --> 00:01:13.708\n[A deep chord swells]\n\n00:01:17.167 --> 00:01:19.958\n[Footsteps and distant car horns]\n\n00:01:28.333 --> 00:01:30.917\n[Delicate, glassy chimes]\n\n00:01:33.375 --> 00:01:36.458\n[Two trains rush past]\n\n00:01:42.292 --> 00:01:44.833\n[Machinery hums and hisses]\n\n00:01:50.333 --> 00:01:53.250\n[A heavy thud, then metallic pings]\n\n00:01:58.375 --> 00:02:00.333\n[Metal slides and clicks]\n\n00:02:04.958 --> 00:02:07.125\n[A single tone lingers]\n\n00:02:10.375 --> 00:02:13.375\n[Strings and brass swell]\n\n00:02:18.125 --> 00:02:20.083\n[Distant thunder]\n\n00:02:34.708 --> 00:02:37.542\n[Fast, overlapping melodies]\n\n00:02:41.792 --> 00:02:43.375\n[A deep beat, then quiet]\n\n00:02:43.542 --> 00:02:46.333\n[Rain patters over soft piano]\n\n00:02:46.583 --> 00:02:47.958\n[Two soft taps]\n\n00:02:55.375 --> 00:02:57.375\n[The train gathers speed]\n\n00:02:58.083 --> 00:03:01.083\n[Strings and drums accelerate]\n\n00:03:02.917 --> 00:03:04.708\n[A soaring chord rings out]\n\n00:03:11.917 --> 00:03:14.500\n[Brass swells over a deep hum]\n\n00:03:16.833 --> 00:03:19.917\n[A low roar builds]\n\n00:03:20.375 --> 00:03:21.833\n[Sudden silence]\n\n00:03:24.042 --> 00:03:26.792\n[Gentle piano and strings]\n\n00:03:30.167 --> 00:03:31.625\n[A single clock tick]\n\n00:03:32.083 --> 00:03:35.625\n[Two piano notes fade away]\n";
@@ -1026,6 +1041,37 @@ try{
  if(Math.abs(movie.volume-.64)>.05)loud.hidden=true
  movie.volume=1
 }catch{loud.hidden=true}
+// Tint the area under X's bar and the status bar with the film's edge colors.
+const edgeCtx=document.createElement('canvas').getContext('2d',{willReadFrequently:true})
+const themeMeta=document.querySelector('meta[name=theme-color]'),belowCtx=get('below').getContext('2d')
+edgeCtx.canvas.width=32;edgeCtx.canvas.height=2
+let lastTop='',lastBottom=''
+const meanHex=(d,o)=>{const c=[0,0,0];for(let i=0;i<32;i++)for(let k=0;k<3;k++)c[k]+=d[o+i*4+k];return '#'+c.map(v=>Math.round(v/32).toString(16).padStart(2,'0')).join('')}
+function matchEdges(){
+ if(!matchMedia('(orientation:portrait)').matches)return
+ let top='#020203',bottom='#020203'
+ const vw=movie.videoWidth,vh=movie.videoHeight,H=roomEl.clientHeight
+ if(started&&vw&&movie.readyState>=2&&roomEl.dataset.state!=='finished'&&view.h>=H-2){
+  const half=Math.min(1,H/view.h)/2,dy=Math.max(2,Math.round(vh*.012))
+  edgeCtx.drawImage(movie,0,Math.round((.5-half)*vh),vw,dy,0,0,32,1)
+  edgeCtx.drawImage(movie,0,Math.round((.5+half)*vh)-dy,vw,dy,0,1,32,1)
+  const d=edgeCtx.getImageData(0,0,32,2).data
+  top=meanHex(d,0);bottom=meanHex(d,128)
+  belowCtx.drawImage(edgeCtx.canvas,0,1,32,1,0,0,32,1)
+ }else{belowCtx.fillStyle=bottom;belowCtx.fillRect(0,0,32,1)}
+ if(bottom!==lastBottom){lastBottom=bottom;document.documentElement.style.background=document.body.style.background=bottom}
+ if(top!==lastTop){lastTop=top;themeMeta.content=get('above').style.backgroundColor=top}
+}
+const safeMatch=()=>{try{matchEdges()}catch{}}
+setInterval(safeMatch,200)
+movie.addEventListener('seeked',safeMatch)
+// The page may extend past the screen for the strip above; keep it from scrolling.
+const keepStill=()=>!(window.visualViewport?.scale>1.01)
+addEventListener('scroll',()=>{if(keepStill()&&(scrollX||scrollY))scrollTo(0,0)},{passive:true})
+// Fill mode lets the picture overflow the screen box; never let that box scroll.
+roomEl.addEventListener('scroll',()=>{if(roomEl.scrollTop||roomEl.scrollLeft)roomEl.scrollTop=roomEl.scrollLeft=0},{passive:true})
+addEventListener('wheel',e=>{if(!e.ctrlKey&&keepStill()&&e.cancelable)e.preventDefault()},{passive:false})
+addEventListener('touchmove',e=>{if(!e.target?.closest?.('input')&&e.touches.length===1&&keepStill()&&e.cancelable)e.preventDefault()},{passive:false})
 titleLight()
 setSpeed(1);setAudio();sizeIcon()
 source(mode(),0)
